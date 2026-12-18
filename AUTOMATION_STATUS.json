@@ -1,0 +1,15 @@
+{
+  "automation_id": "Automation_6a9ed02f7ba881918feae1e514cc734a",
+  "schedule": "매일 09:00 Asia/Seoul",
+  "next_run": "2026-11-13T09:00:00+09:00",
+  "enabled": true,
+  "source_access": "fresh clone verified",
+  "manual_trial": "passed: article, image, homepage, sitemap and RSS readback confirmed",
+  "scheduled_trial": "passed: one-time cloud article creation, source recovery, verification, publish and public readback for excel-print-without-cutoff",
+  "external_paid_api": false,
+  "last_retry": "2026-11-12 Asia/Seoul",
+  "diagnostic_task": "Automation_f6b0afdeed78819188f9149a86299836",
+  "diagnostic_status": "one-time cloud read-only check scheduled; result pending",
+  "cycle_format": "YYYY-MM-DD Asia/Seoul",
+  "usage_metrics": "Only runtime-provided values; image/tool counts recorded; account billing unavailable"
+}

@@ -1,0 +1,65 @@
+# 일하다 막힐 때
+
+> 신입 직장인을 위한 엑셀·파일·문서·메일·브라우저 업무 문제 해결 가이드
+
+이 사이트는 AI를 활용해 공식 자료 조사, 글 작성, 검사와 발행을 진행합니다. 운영자가 모든 기능을 직접 실행하거나 매 글을 수동 검수한 것은 아닙니다. 직접 실행한 범위와 공식 자료만 확인한 범위는 각 글의 안내를 확인해 주세요.
+
+## 주요 페이지
+- [홈](https://workday-help-kgs.faircarrot2.chatgpt.site/): 최신 게시글 목록
+- [처음이라면 여기부터](https://workday-help-kgs.faircarrot2.chatgpt.site/start-here/): 처음 맡는 업무에 맞춘 안내 순서
+- [운영자와 제작 방식](https://workday-help-kgs.faircarrot2.chatgpt.site/about#operator): 개인 운영자 정보와 AI 활용 범위
+- [콘텐츠 원칙](https://workday-help-kgs.faircarrot2.chatgpt.site/editorial): 출처·검증과 오류 수정 원칙
+- [오류 제보](https://workday-help-kgs.faircarrot2.chatgpt.site/feedback): 막힌 단계와 사용 환경을 알리는 방법
+
+## 업무 분류
+- [엑셀](https://workday-help-kgs.faircarrot2.chatgpt.site/excel/): 엑셀 기초와 데이터 정리
+- [브라우저](https://workday-help-kgs.faircarrot2.chatgpt.site/browser/): 브라우저와 웹 업무
+- [파일·폴더](https://workday-help-kgs.faircarrot2.chatgpt.site/files/): 파일과 폴더 기본 사용법
+- [문서·PDF](https://workday-help-kgs.faircarrot2.chatgpt.site/documents/): 문서와 PDF 기본 사용법
+- [업무 메일](https://workday-help-kgs.faircarrot2.chatgpt.site/email/): 업무 메일과 파일 공유
+- [기본 PC](https://workday-help-kgs.faircarrot2.chatgpt.site/pc-basics/): 기본 PC 사용법
+
+## 업무 해결 가이드
+- [예전 업무 메일을 찾기 어려울 때 Outlook 검색 필터로 좁히기](https://workday-help-kgs.faircarrot2.chatgpt.site/outlook-find-old-email-with-filters/): Outlook 웹 검색에서 발신자·제목·날짜·첨부 파일 필터를 조합해 예전 업무 메일을 빠르게 좁히는 순서를 신입 직장인 눈높이로 안내해요.
+- [보고서 마감 중 알림이 계속 뜰 때 Windows 집중 세션 켜기](https://workday-help-kgs.faircarrot2.chatgpt.site/windows-start-focus-session/): Windows 11 집중 세션으로 일정 시간 알림을 조용히 하고, 끝난 뒤 놓친 알림을 확인하는 순서를 신입 직장인 눈높이로 안내해요.
+- [브라우저 탭이 업무마다 뒤섞였을 때 Edge 작업 영역으로 나누기](https://workday-help-kgs.faircarrot2.chatgpt.site/edge-organize-tabs-with-workspaces/): Microsoft Edge 작업 영역으로 여러 프로젝트의 탭을 따로 묶고 다시 열기 쉽게 정리하는 순서를 신입 직장인 눈높이로 안내해요.
+- [회의 전에 열린 창을 업무별로 나눠 정리해야 할 때](https://workday-help-kgs.faircarrot2.chatgpt.site/windows-separate-work-with-virtual-desktops/): Windows 11 작업 보기와 여러 데스크톱을 이용해 회의용 창과 다른 업무 창을 분리하고 안전하게 전환하는 순서를 안내해요.
+- [Outlook에서 특정 발신자 메일을 폴더로 자동 분류해야 할 때](https://workday-help-kgs.faircarrot2.chatgpt.site/outlook-auto-move-sender-rule/): 새 Outlook에서 특정 발신자의 새 메일을 지정한 폴더로 자동 이동하는 받은 편지함 규칙을 만들고 확인하는 순서를 안내해요.
+- [OneDrive로 공유한 파일을 보기 전용으로 바꿔야 할 때](https://workday-help-kgs.faircarrot2.chatgpt.site/onedrive-change-edit-to-view/): 이미 공유한 OneDrive 파일에서 사람별 권한과 공유 링크 권한을 함께 확인하고 편집 가능 상태를 보기 전용으로 바꾸는 순서를 안내해요.
+- [엑셀에서 이름과 부서가 한 열에 붙어 있을 때](https://workday-help-kgs.faircarrot2.chatgpt.site/excel-split-text-to-columns/): 엑셀 한 열에 이름·부서·전화번호가 함께 들어 있을 때 텍스트 나누기로 각 항목을 별도 열에 안전하게 분리하는 순서를 안내해요.
+- [Word 보고서에 다른 창 화면을 바로 넣어야 할 때](https://workday-help-kgs.faircarrot2.chatgpt.site/word-insert-screen-clipping/): Windows용 Word에서 열려 있는 다른 프로그램 창 전체 또는 필요한 부분만 화면 캡처로 잘라 보고서에 바로 넣는 순서를 안내해요.
+- [PowerPoint 발표 중 내 노트는 나만 보고 슬라이드만 보여야 할 때](https://workday-help-kgs.faircarrot2.chatgpt.site/powerpoint-presenter-view/): Windows용 PowerPoint에서 발표자 보기를 켜고 노트북에는 발표 노트와 다음 슬라이드를, 청중 화면에는 현재 슬라이드만 표시하는 순서를 안내해요.
+- [Word 보고서에서 넓은 표가 있는 페이지만 가로로 바꿔야 할 때](https://workday-help-kgs.faircarrot2.chatgpt.site/word-landscape-selected-pages/): Windows용 Word에서 넓은 표나 그림이 있는 부분만 선택해 가로 방향으로 바꾸고 인쇄 미리보기에서 앞뒤 페이지와 출력 방향을 확인하는 순서를 안내해요.
+- [답변을 기다리는 메일을 잊지 않게 표시해야 할 때](https://workday-help-kgs.faircarrot2.chatgpt.site/outlook-follow-up-reminder/): 클래식 Outlook에서 답변이 필요한 보낸 메일에 후속 조치 날짜와 알림을 설정하고, 회신을 받은 뒤 완료 처리하는 순서를 안내해요.
+- [자주 쓰는 폴더를 매번 다시 찾아야 할 때](https://workday-help-kgs.faircarrot2.chatgpt.site/windows-pin-folder-quick-access/): Windows 11 파일 탐색기에서 자주 쓰는 업무 폴더를 빠른 실행에 고정하고 Home·왼쪽 탐색창에서 바로 여는 순서를 안내해요.
+- [메뉴가 닫히기 전에 화면을 캡처해야 할 때](https://workday-help-kgs.faircarrot2.chatgpt.site/windows-delay-screenshot/): Windows 캡처 도구의 지연 시간을 설정해 드롭다운 메뉴나 팝업을 열어 둔 채 필요한 영역만 화면 캡처하는 순서를 안내해요.
+- [Edge에서 인쇄한 웹페이지에 날짜·배경이 빠질 때](https://workday-help-kgs.faircarrot2.chatgpt.site/edge-print-webpage/): Microsoft Edge에서 웹페이지를 인쇄할 때 빠진 날짜·페이지 번호와 배경색·이미지를 More settings에서 포함하고 미리 보기로 확인하는 순서를 안내해요.
+- [휴가 전에 Outlook 자동 회신을 설정해야 할 때](https://workday-help-kgs.faircarrot2.chatgpt.site/outlook-automatic-replies/): 휴가나 외근 전에 새 Outlook·Outlook 웹 또는 클래식 Outlook에서 자동 회신 기간과 내부·외부 안내 문구를 안전하게 설정하는 순서를 안내해요.
+- [두 문서를 나란히 띄워 비교해야 할 때](https://workday-help-kgs.faircarrot2.chatgpt.site/windows-snap-side-by-side/): Windows의 창 맞춤 기능으로 두 문서를 화면 양쪽에 나란히 배치하고, 비교가 끝난 뒤 원래 크기로 되돌리는 순서를 안내해요.
+- [PowerPoint 파일이 너무 커 메일에 첨부되지 않을 때](https://workday-help-kgs.faircarrot2.chatgpt.site/powerpoint-compress-pictures/): 사진이 많은 PowerPoint 파일을 복사본에서 압축해 메일 첨부 용량을 줄이고, 화질과 복원 가능성을 안전하게 확인하는 순서를 안내해요.
+- [엑셀 명단에서 중복된 이름만 빠르게 표시해야 할 때](https://workday-help-kgs.faircarrot2.chatgpt.site/excel-highlight-duplicate-values/): 엑셀 명단에서 같은 이름이나 사번이 두 번 이상 들어간 셀을 조건부 서식으로 표시하고, 삭제 전에 안전하게 확인하는 순서를 안내해요.
+- [Word 보고서 표지에서 머리글·페이지 번호만 빼야 할 때](https://workday-help-kgs.faircarrot2.chatgpt.site/word-remove-first-page-header/): Word 보고서의 둘째 페이지부터 머리글과 페이지 번호를 유지하면서 표지만 비우는 Different First Page 설정 순서를 안내해요.
+- [OneDrive 파일을 이전 버전으로 되돌려야 할 때](https://workday-help-kgs.faircarrot2.chatgpt.site/onedrive-restore-file-version/): 공유 파일을 잘못 덮어썼을 때 OneDrive 웹 또는 Windows 파일 탐색기에서 버전 기록을 열고 이전 버전을 확인해 복원하는 순서를 안내해요.
+- [Word 문서의 수정 표시를 완전히 없애야 할 때](https://workday-help-kgs.faircarrot2.chatgpt.site/word-accept-tracked-changes/): Word 문서에 남은 밑줄·취소선·여백 표시를 숨기기만 하지 않고 변경 내용을 하나씩 검토해 수락하거나 거부하는 순서를 안내해요.
+- [Outlook 메일을 정해진 시간에 보내야 할 때](https://workday-help-kgs.faircarrot2.chatgpt.site/outlook-schedule-send/): 업무 시간이 아닌 때 작성한 메일을 새 Outlook 또는 Outlook 웹에서 날짜와 시간을 정해 예약 발송하는 순서를 안내해요.
+- [Edge에서 웹 글자가 너무 작거나 복잡하게 보일 때](https://workday-help-kgs.faircarrot2.chatgpt.site/edge-read-small-text/): 업무 사이트의 글자가 작거나 주변 요소가 많아 읽기 어려울 때 Edge의 페이지 확대와 읽기 모드를 구분해 사용하는 순서를 안내해요.
+- [PowerPoint 발표자 노트를 출력해야 할 때](https://workday-help-kgs.faircarrot2.chatgpt.site/powerpoint-print-speaker-notes/): 슬라이드 아래에 적은 발표자 노트가 인쇄물에서 빠질 때 Notes Pages를 선택해 슬라이드와 노트를 함께 출력하는 순서를 안내해요.
+- [파일 탐색기 홈에 최근 파일이 계속 보일 때](https://workday-help-kgs.faircarrot2.chatgpt.site/windows-hide-recent-files/): 공용 PC나 화면 공유 전에 Windows 파일 탐색기 홈의 최근 파일을 한 개만 목록에서 빼거나, 최근 파일·자주 쓰는 폴더 표시를 끄는 순서를 안내해요.
+- [Outlook에서 잘못 보낸 메일을 회수하고 싶을 때](https://workday-help-kgs.faircarrot2.chatgpt.site/outlook-recall-sent-email/): Outlook에서 보낸 메일 회수가 가능한 조건을 먼저 확인하고, 새 Outlook과 클래식 Outlook에서 회수 요청과 결과 보고서를 확인하는 순서를 안내해요.
+- [Word 문서 끝의 빈 페이지가 지워지지 않을 때](https://workday-help-kgs.faircarrot2.chatgpt.site/word-remove-blank-page/): Word 문서 끝이나 중간에 생긴 빈 페이지를 지우기 전에 단락 기호, 수동 페이지 나누기, 구역 나누기를 구분하는 순서를 안내해요.
+- [Windows에서 캡처한 화면이 어디 저장됐는지 모를 때](https://workday-help-kgs.faircarrot2.chatgpt.site/windows-screenshot-save-location/): 화면을 캡처했는데 이미지가 보이지 않을 때 캡처 방식에 따라 클립보드와 사진의 스크린샷 폴더를 구분해 찾는 순서를 안내해요.
+- [Outlook에서 첨부파일 대신 공유 링크를 보낼 때](https://workday-help-kgs.faircarrot2.chatgpt.site/outlook-attachment-or-link/): Outlook 메일에서 파일 복사본과 OneDrive 공유 링크 중 무엇을 보낼지 고르고, 수신자의 보기·편집 권한을 확인하는 순서를 안내해요.
+- [Word 문서를 PDF로 보내야 할 때](https://workday-help-kgs.faircarrot2.chatgpt.site/word-save-as-pdf/): 수정 가능한 Word 파일 대신 모양을 유지한 PDF를 보내야 할 때 Windows용 Word와 Word 웹에서 PDF로 저장하는 순서를 안내해요.
+- [파일 이름 끝의 .xlsx·.pdf가 안 보일 때](https://workday-help-kgs.faircarrot2.chatgpt.site/windows-show-file-extensions/): 받은 파일이 엑셀인지 PDF인지 헷갈릴 때 Windows 파일 탐색기에서 확장명을 표시하고 실제 파일 형식을 확인하는 순서를 안내해요.
+- [엑셀 인쇄에서 마지막 열만 다음 장에 나올 때](https://workday-help-kgs.faircarrot2.chatgpt.site/excel-print-without-cutoff/): 엑셀 주문 목록을 인쇄했더니 비고 열만 다음 장에 나오나요? 너비 1페이지·높이 자동과 표 전체 한 장 맞춤의 차이를 공식 화면과 XLSX 예제로 설명해요.
+- [엑셀에서 Enter를 누르면 아래 셀로 이동할 때](https://workday-help-kgs.faircarrot2.chatgpt.site/excel-cell-line-break/): 상담 메모를 엑셀 한 셀 안에서 두 줄로 나누고 싶을 때 Windows·Mac 단축키를 구분해요. 줄이 가려지는 경우의 텍스트 줄 바꿈과 행 높이도 안내해요.
+- [고객코드 00123이 엑셀에서 123으로 바뀔 때](https://workday-help-kgs.faircarrot2.chatgpt.site/excel-leading-zero/): 받은 고객 목록의 00123이 123으로 바뀌었나요? Excel에서 앞자리 0을 유지하는 텍스트 입력과 CSV 가져오기를 실제 화면·연습 파일로 안내해요.
+- [엑셀로 받은 CSV를 열었는데 한글이 깨질 때](https://workday-help-kgs.faircarrot2.chatgpt.site/excel-csv-encoding/): CSV의 고객명이 이상한 글자로 보일 때 원본을 보관하고 UTF-8 가져오기와 열 구분을 확인하는 방법을 공식 화면과 가상 데이터 예제로 안내해요.
+- [방금 다운로드한 파일이 어디 있는지 모를 때](https://workday-help-kgs.faircarrot2.chatgpt.site/chrome-download-folder/): 브라우저에서 받은 파일을 찾지 못할 때 다운로드 기록과 저장 폴더를 확인하는 순서예요. Chromium 실제 화면과 회사 관리 정책으로 설정이 잠긴 경우를 함께 설명해요.
+- [증명서 발급 버튼을 눌러도 새 창이 안 열릴 때](https://workday-help-kgs.faircarrot2.chatgpt.site/chrome-popup/): 발급·결제 버튼을 눌러도 새 창이 뜨지 않을 때 Chrome의 팝업 차단과 사이트별 예외를 확인해요. 실제 설정 화면과 버전 차이를 함께 안내해요.
+- [작업 중 크롬 사이트 알림이 계속 뜰 때](https://workday-help-kgs.faircarrot2.chatgpt.site/chrome-notifications/): 작업을 방해하는 브라우저 알림이 반복될 때 발신 사이트와 알림 권한을 확인하는 방법이에요. 실제 화면으로 사이트별 설정과 조직 정책의 차이를 안내해요.
+
+## 연락처
+- [오류 제보 및 문의](https://workday-help-kgs.faircarrot2.chatgpt.site/feedback)
+
+프로그램 버전·운영체제·표시 언어와 공식 자료 확인 날짜는 각 글에 표시됩니다. 기능 설명은 해당 글의 공식 출처와 함께 확인해 주세요.

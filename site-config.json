@@ -1,0 +1,24 @@
+{
+  "views": {"enabled":true,"endpoint":"https://axxasdizxopfhvzqwmwu.supabase.co/functions/v1/article-views","publishable_key":"sb_publishable_POLHv_Xr9mA3JpJZhbLmFQ_cWXlEse2"},
+  "origin": "https://workday-help-kgs.faircarrot2.chatgpt.site",
+  "public_indexing": true,
+  "verification": {
+    "google": "3iz4HW90F6RIPx1CFAprd1_ZCs_RZ7V5oX3KxaZ_Xbs",
+    "naver": "0c201f534d453e6849bccca9209ac6e7ebb21a41"
+  },
+  "ads": {
+    "enabled": false,
+    "publisher_id": "",
+    "slots": {
+      "after_methods": "",
+      "article_end": ""
+    }
+  },
+  "affiliate_links": {},
+  "contact_email": "saaad26@gmail.com",
+  "analytics": {
+    "provider": "ga4",
+    "enabled": true,
+    "measurement_id": "G-HMS5FMBQJP"
+  }
+}

@@ -1,0 +1,541 @@
+[
+  {
+    "article": "excel-leading-zero",
+    "image": "assets/excel-zero-before-official.png",
+    "reference": "https://support.microsoft.com/en-us/excel/keeping-leading-zeros-and-large-numbers",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-11-12"
+  },
+  {
+    "article": "excel-leading-zero",
+    "image": "assets/excel-zero-text-official.png",
+    "reference": "https://support.microsoft.com/en-us/excel/keeping-leading-zeros-and-large-numbers",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-11-12"
+  },
+  {
+    "article": "excel-csv-encoding",
+    "image": "assets/excel-csv-data-menu-official.png",
+    "reference": "https://support.microsoft.com/en-gb/excel/opening-csv-utf-8-files-correctly-in-excel",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-11-12"
+  },
+  {
+    "article": "excel-csv-encoding",
+    "image": "assets/excel-csv-search-official.png",
+    "reference": "https://support.microsoft.com/en-gb/excel/opening-csv-utf-8-files-correctly-in-excel",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-11-12"
+  },
+  {
+    "article": "chrome-download-folder",
+    "image": "assets/chromium-downloads-list.png",
+    "reference": "https://support.google.com/chrome/answer/95759?hl=ko",
+    "credit": "직접 캡처 · Chromium 156.0.8078.79 · Linux · 영문 UI · 가상 실습 프로필",
+    "checked": "2026-11-12"
+  },
+  {
+    "article": "chrome-download-folder",
+    "image": "assets/chromium-downloads-top.png",
+    "reference": "https://support.google.com/chrome/answer/95759?hl=ko",
+    "credit": "직접 캡처 · Chromium 156.0.8078.79 · Linux · 영문 UI · 가상 실습 프로필",
+    "checked": "2026-11-12"
+  },
+  {
+    "article": "chrome-popup",
+    "image": "assets/chromium-popups-top.png",
+    "reference": "https://support.google.com/chrome/answer/95472?hl=ko",
+    "credit": "직접 캡처 · Chromium 156.0.8078.79 · Linux · 영문 UI · 가상 실습 프로필",
+    "checked": "2026-11-12"
+  },
+  {
+    "article": "chrome-popup",
+    "image": "assets/chromium-popups-dialog.png",
+    "reference": "https://support.google.com/chrome/answer/95472?hl=ko",
+    "credit": "직접 캡처 · Chromium 156.0.8078.79 · Linux · 영문 UI · 가상 실습 프로필",
+    "checked": "2026-11-12"
+  },
+  {
+    "article": "chrome-notifications",
+    "image": "assets/chromium-notifications-top.png",
+    "reference": "https://support.google.com/chrome/answer/3220216?hl=ko",
+    "credit": "직접 캡처 · Chromium 156.0.8078.79 · Linux · 영문 UI · 가상 실습 프로필",
+    "checked": "2026-11-12"
+  },
+  {
+    "article": "chrome-notifications",
+    "image": "assets/chromium-notifications-site-details.png",
+    "reference": "https://support.google.com/chrome/answer/3220216?hl=ko",
+    "credit": "직접 캡처 · Chromium 156.0.8078.79 · Linux · 영문 UI · 가상 실습 프로필",
+    "checked": "2026-11-12"
+  },
+  {
+    "article": "excel-cell-line-break",
+    "image": "assets/excel-wrap-text-official.png",
+    "reference": "https://support.microsoft.com/en-us/excel/wrap-text-in-a-cell-in-excel",
+    "credit": "Microsoft 공식 도움말의 메뉴 이미지 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-11-12"
+  },
+  {
+    "article": "excel-cell-line-break",
+    "image": "assets/excel-rowheight-official.png",
+    "reference": "https://support.microsoft.com/en-us/excel/change-column-width-or-row-height",
+    "credit": "Microsoft 공식 도움말의 화면 이미지 · Excel 웹 버전 · 직접 촬영한 화면 아님",
+    "checked": "2026-11-12"
+  },
+  {
+    "article": "excel-print-without-cutoff",
+    "image": "assets/excel2016-scaletofit.png",
+    "reference": "https://support.microsoft.com/en-us/excel/scale-a-worksheet",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · 영문·이전 UI 예시 · 직접 촬영한 화면 아님",
+    "checked": "2026-11-12"
+  },
+  {
+    "article": "excel-print-without-cutoff",
+    "image": "assets/excel-fitto-dialog.png",
+    "reference": "https://support.microsoft.com/en-us/excel/fit-to-one-page-in-excel",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · 영문·이전 UI 예시 · 직접 촬영한 화면 아님",
+    "checked": "2026-11-12"
+  },
+  {
+    "article": "windows-show-file-extensions",
+    "image": "assets/windows11-file-extensions-official.png",
+    "reference": "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/common-file-name-extensions-in-windows",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Windows 11 · 스페인어 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-11-13"
+  },
+  {
+    "article": "windows-show-file-extensions",
+    "image": "assets/windows10-file-extensions-official.png",
+    "reference": "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/common-file-name-extensions-in-windows",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Windows 10 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-11-13"
+  },
+  {
+    "article": "word-save-as-pdf",
+    "image": "assets/word-save-as-pdf-official.jpg",
+    "reference": "https://support.microsoft.com/en-us/office/collab-files/save-or-convert-to-pdf-or-xps-in-office-desktop-apps",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Windows용 Word 데스크톱 앱 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-11-14"
+  },
+  {
+    "article": "word-save-as-pdf",
+    "image": "assets/word-web-open-desktop-official.png",
+    "reference": "https://support.microsoft.com/en-us/office/collab-files/save-or-convert-to-pdf-or-xps-in-office-desktop-apps",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Word 웹 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-11-14"
+  },
+  {
+    "article": "outlook-attachment-or-link",
+    "image": "assets/outlook-upload-onedrive-official.jpg",
+    "reference": "https://support.microsoft.com/en-us/outlook/mail/add-pictures-or-attach-files-to-emails-in-outlook",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · 새 Outlook for Windows · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-11-15"
+  },
+  {
+    "article": "outlook-attachment-or-link",
+    "image": "assets/outlook-link-permissions-official.jpg",
+    "reference": "https://support.microsoft.com/en-us/outlook/mail/add-pictures-or-attach-files-to-emails-in-outlook",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · 새 Outlook for Windows · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-11-15"
+  },
+  {
+    "article": "windows-screenshot-save-location",
+    "image": "assets/snipping-tool-opened-official.png",
+    "reference": "https://support.microsoft.com/en-us/windows/apps/use-snipping-tool-to-capture-screenshots",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Windows 11 캡처 도구 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-11-16"
+  },
+  {
+    "article": "windows-screenshot-save-location",
+    "image": "assets/snipping-tool-mode-official.png",
+    "reference": "https://support.microsoft.com/en-us/windows/apps/use-snipping-tool-to-capture-screenshots",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Windows 11 캡처 도구 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-11-16"
+  },
+  {
+    "article": "word-remove-blank-page",
+    "image": "assets/word-page-break-desktop-official.png",
+    "reference": "https://support.microsoft.com/en-gb/word/remove-a-page-break-in-word",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Word 데스크톱(Windows 안내) · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-11-17"
+  },
+  {
+    "article": "word-remove-blank-page",
+    "image": "assets/word-page-break-web-official.png",
+    "reference": "https://support.microsoft.com/en-gb/word/remove-a-page-break-in-word",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Word 웹 편집 보기 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-11-17"
+  },
+  {
+    "article": "outlook-recall-sent-email",
+    "image": "assets/outlook-recall-menu-official.png",
+    "reference": "https://support.microsoft.com/en-gb/outlook/mail/how-to-recall-an-email-in-outlook-requirements-limitations-steps",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · 클래식 Outlook 간소화 리본 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-11-18"
+  },
+  {
+    "article": "outlook-recall-sent-email",
+    "image": "assets/outlook-recall-dialog-official.png",
+    "reference": "https://support.microsoft.com/en-gb/outlook/mail/how-to-recall-an-email-in-outlook-requirements-limitations-steps",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Outlook 2016 회수 옵션 대화상자 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-11-18"
+  },
+  {
+    "article": "windows-hide-recent-files",
+    "image": "assets/file-explorer-remove-recent-official.jpg",
+    "reference": "https://support.microsoft.com/en-us/windows/experience/fileexplorer/file-explorer-in-windows",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Windows 10 파일 탐색기 Quick access · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-11-19"
+  },
+  {
+    "article": "windows-hide-recent-files",
+    "image": "assets/file-explorer-privacy-options-official.jpg",
+    "reference": "https://support.microsoft.com/en-us/windows/experience/fileexplorer/file-explorer-in-windows",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Windows 10 File Explorer Options · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-11-19"
+  },
+  {
+    "article": "powerpoint-print-speaker-notes",
+    "image": "assets/powerpoint-normal-notes-official.png",
+    "reference": "https://support.microsoft.com/en-us/powerpoint/create-and-print-notes-pages?ad=us&correlationid=fedb2a09-b2dc-46e0-9b34-3484bf7ea19d&ocmsassetid=ha010362715&rs=en-us&ui=en-us",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Windows용 PowerPoint 데스크톱 앱 기본 보기 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-11-20"
+  },
+  {
+    "article": "powerpoint-print-speaker-notes",
+    "image": "assets/powerpoint-notes-page-official.png",
+    "reference": "https://support.microsoft.com/en-us/powerpoint/create-and-print-notes-pages?ad=us&correlationid=fedb2a09-b2dc-46e0-9b34-3484bf7ea19d&ocmsassetid=ha010362715&rs=en-us&ui=en-us",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Windows용 PowerPoint 데스크톱 앱 Notes Page 보기 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-11-20"
+  },
+  {
+    "article": "edge-read-small-text",
+    "image": "assets/edge-page-zoom-official.png",
+    "reference": "https://support.microsoft.com/en-us/accessibility/edge/accessibility-features-in-microsoft-edge",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Windows용 Microsoft Edge 접근성 설정 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-11-21"
+  },
+  {
+    "article": "edge-read-small-text",
+    "image": "assets/edge-reading-mode-font-official.png",
+    "reference": "https://support.microsoft.com/en-us/edge/use-immersive-reader-in-microsoft-edge",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Windows 10·11용 Microsoft Edge 읽기 모드 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-11-21"
+  },
+  {
+    "article": "outlook-schedule-send",
+    "image": "assets/outlook-schedule-send/schedule-send-menu.png",
+    "reference": "https://support.microsoft.com/en-us/outlook/media/schedule-send-documentation-screenshot.png",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · 새 Outlook for Windows·Outlook 웹 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-11-22"
+  },
+  {
+    "article": "outlook-schedule-send",
+    "image": "assets/outlook-schedule-send/schedule-send-time.png",
+    "reference": "https://support.microsoft.com/en-us/outlook/media/schedule-send-screenshot-2.png",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · 새 Outlook for Windows·Outlook 웹 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-11-22"
+  },
+  {
+    "article": "word-accept-tracked-changes",
+    "image": "assets/word-accept-tracked-changes/markup-view.png",
+    "reference": "https://support.microsoft.com/en-us/word/media/seeing-markings-in-review-in-word.png",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Windows용 Word 검토 탭 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-11-23"
+  },
+  {
+    "article": "word-accept-tracked-changes",
+    "image": "assets/word-accept-tracked-changes/accept-reject.png",
+    "reference": "https://support.microsoft.com/en-us/word/media/accept-and-reject-buttons-in-the-tracking-group.png",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Windows용 Word 변경 내용 검토 영역 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-11-23"
+  },
+  {
+    "article": "onedrive-restore-file-version",
+    "image": "assets/onedrive-restore-file-version/version-history-pane.png",
+    "reference": "https://support.microsoft.com/en-us/onedrive/media/version-history-pane-001.png",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · OneDrive 웹 버전 기록 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-11-24"
+  },
+  {
+    "article": "onedrive-restore-file-version",
+    "image": "assets/onedrive-restore-file-version/file-explorer-menu.png",
+    "reference": "https://support.microsoft.com/en-us/onedrive/media/onedrive-file-explorer-version-history-001.png",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Windows 파일 탐색기·OneDrive 동기화 앱 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-11-24"
+  },
+  {
+    "article": "word-remove-first-page-header",
+    "image": "assets/word-remove-first-page-header/edit-header.png",
+    "reference": "https://support.microsoft.com/en-us/word/media/o365-word-edit-header.png",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Windows용 Word 머리글 메뉴 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-11-25"
+  },
+  {
+    "article": "word-remove-first-page-header",
+    "image": "assets/word-remove-first-page-header/different-first-page.png",
+    "reference": "https://support.microsoft.com/en-us/word/media/o365-word-different-first-page.png",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Windows용 Word Header & Footer 탭 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-11-25"
+  },
+  {
+    "article": "excel-highlight-duplicate-values",
+    "image": "assets/excel-highlight-duplicate-values/conditional-formatting-menu.png",
+    "reference": "https://support.microsoft.com/en-us/excel/media/remove-duplicates-1.png",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Excel for Microsoft 365·2024·2021·2019·2016 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-11-26"
+  },
+  {
+    "article": "excel-highlight-duplicate-values",
+    "image": "assets/excel-highlight-duplicate-values/duplicate-values-dialog.png",
+    "reference": "https://support.microsoft.com/en-us/excel/media/remove-duplicates-2.png",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Excel for Microsoft 365·2024·2021·2019·2016 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-11-26"
+  },
+  {
+    "article": "powerpoint-compress-pictures",
+    "image": "assets/powerpoint-compress-pictures/compress-pictures-dialog.png",
+    "reference": "https://support.microsoft.com/en-us/powerpoint/media/xl-compress-pictures-001.png",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Windows용 PowerPoint 그림 압축 대화상자 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-11-28"
+  },
+  {
+    "article": "powerpoint-compress-pictures",
+    "image": "assets/powerpoint-compress-pictures/image-size-quality.png",
+    "reference": "https://support.microsoft.com/en-us/powerpoint/media/ppt-image-size-and-quality-001.png",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Windows용 PowerPoint Options의 Image Size and Quality · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-11-28"
+  },
+  {
+    "article": "windows-snap-side-by-side",
+    "image": "assets/windows-snap-side-by-side/snap-flyout.png",
+    "reference": "https://support.microsoft.com/en-us/windows/media/snap-flyout.png",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Windows 11 Snap flyout · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-11-29"
+  },
+  {
+    "article": "windows-snap-side-by-side",
+    "image": "assets/windows-snap-side-by-side/snap-assist.png",
+    "reference": "https://support.microsoft.com/en-us/windows/media/snap-assist.png",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Windows 11 Snap Assist · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-11-29"
+  },
+  {
+    "article": "outlook-automatic-replies",
+    "image": "assets/outlook-automatic-replies/automatic-replies-button.png",
+    "reference": "https://support.microsoft.com/en-us/outlook/media/screenshot-showing-automatic-replies-button.png",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · 클래식 Outlook for Windows · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-11-30"
+  },
+  {
+    "article": "outlook-automatic-replies",
+    "image": "assets/outlook-automatic-replies/automatic-replies-dialog.png",
+    "reference": "https://support.microsoft.com/en-us/outlook/media/outlook-2016-onoroff1.png",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · 클래식 Outlook 2016 자동 회신 대화상자 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-11-30"
+  },
+  {
+    "article": "edge-print-webpage",
+    "image": "assets/edge-print-webpage/headers-footers-option.png",
+    "reference": "https://support.microsoft.com/en-us/edge/media/headers-footers-option.png",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Microsoft Edge 인쇄 설정 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-12-01"
+  },
+  {
+    "article": "edge-print-webpage",
+    "image": "assets/edge-print-webpage/background-graphics-option.png",
+    "reference": "https://support.microsoft.com/en-us/edge/media/background-graphics-option.png",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Microsoft Edge 인쇄 설정 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-12-01"
+  },
+  {
+    "article": "windows-delay-screenshot",
+    "image": "assets/windows-delay-screenshot/snipping-tool-opened.png",
+    "reference": "https://support.microsoft.com/en-gb/windows/media/snipping-tool-opened-png.png",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Windows 11 캡처 도구 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-12-02"
+  },
+  {
+    "article": "windows-delay-screenshot",
+    "image": "assets/windows-delay-screenshot/snipping-tool-mode.png",
+    "reference": "https://support.microsoft.com/en-gb/windows/media/snipping-tool-mode-png.png",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Windows 11 캡처 도구 모드 메뉴 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-12-02"
+  },
+  {
+    "article": "windows-pin-folder-quick-access",
+    "image": "assets/windows-pin-folder-quick-access/pin-to-quick-access.png",
+    "reference": "https://support.microsoft.com/en-us/windows/media/quick-access-option-in-file-explorer.png",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Windows 11 파일 탐색기 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-12-03"
+  },
+  {
+    "article": "windows-pin-folder-quick-access",
+    "image": "assets/windows-pin-folder-quick-access/file-explorer-known-folders.png",
+    "reference": "https://support.microsoft.com/en-us/windows/media/file-explorer-known-folders-png.png",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Windows 11 버전 22H2 이상 파일 탐색기 Home · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-12-03"
+  },
+  {
+    "article": "outlook-follow-up-reminder",
+    "image": "assets/outlook-follow-up-reminder/follow-up-menu.jpg",
+    "reference": "https://support.microsoft.com/en-us/outlook/media/o15-ol-mail-compose-tags-follow-up.jpg",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · 클래식 Outlook for Windows · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-12-04"
+  },
+  {
+    "article": "outlook-follow-up-reminder",
+    "image": "assets/outlook-follow-up-reminder/follow-up-custom.jpg",
+    "reference": "https://support.microsoft.com/en-us/outlook/media/o15-ol-mail-compose-tags-follow-up-custom.jpg",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · 클래식 Outlook for Windows · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-12-04"
+  },
+  {
+    "article": "word-landscape-selected-pages",
+    "image": "assets/word-landscape-selected-pages/page-setup-selected-text.png",
+    "reference": "https://support.microsoft.com/en-us/word/media/word-365-page-setup-apply-to-selected-text.png",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Windows용 Word 데스크톱 앱 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-12-05"
+  },
+  {
+    "article": "word-landscape-selected-pages",
+    "image": "assets/word-landscape-selected-pages/print-preview-landscape.png",
+    "reference": "https://support.microsoft.com/en-us/word/media/word-365-print-orientation-landscape.png",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Windows용 Word 데스크톱 앱 인쇄 미리보기 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-12-05"
+  },
+  {
+    "article": "powerpoint-presenter-view",
+    "image": "assets/powerpoint-presenter-view/use-presenter-view.png",
+    "reference": "https://support.microsoft.com/en-us/powerpoint/media/ppt2016-slideshowtab-presenterviewcheckbox.png",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Windows용 PowerPoint 데스크톱 앱 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-12-07"
+  },
+  {
+    "article": "powerpoint-presenter-view",
+    "image": "assets/powerpoint-presenter-view/presenter-view.png",
+    "reference": "https://support.microsoft.com/en-us/powerpoint/media/ppt-presenterview-noteshighlighted.png",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Windows용 PowerPoint 데스크톱 앱 발표자 보기 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-12-07"
+  },
+  {
+    "article": "word-insert-screen-clipping",
+    "image": "assets/word-insert-screen-clipping/screenshot-button.png",
+    "reference": "https://support.microsoft.com/en-us/office/media/ogv15wordimagesscreenshot.png",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Windows용 Word 데스크톱 앱 클래식 리본 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-12-08"
+  },
+  {
+    "article": "word-insert-screen-clipping",
+    "image": "assets/word-insert-screen-clipping/screenshot-gallery.png",
+    "reference": "https://support.microsoft.com/en-us/office/media/ogv15screenshotgallery.png",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Windows용 Word Screenshot 갤러리 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-12-08"
+  },
+  {
+    "article": "excel-split-text-to-columns",
+    "image": "assets/excel-split-text-to-columns/split-options.png",
+    "reference": "https://support.microsoft.com/en-us/excel/media/split-text-to-columns-options.png",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Excel 데스크톱 앱 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-12-09"
+  },
+  {
+    "article": "excel-split-text-to-columns",
+    "image": "assets/excel-split-text-to-columns/split-results.png",
+    "reference": "https://support.microsoft.com/en-us/excel/media/split-text-to-columns-results.png",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Excel 데스크톱 앱 결과 예시 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-12-09"
+  },
+  {
+    "article": "onedrive-change-edit-to-view",
+    "image": "assets/onedrive-change-edit-to-view/person-permission-menu.png",
+    "reference": "https://support.microsoft.com/en-us/onedrive/media/existing-access-permissions-menu.png",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · OneDrive 웹 회사·학교 계정 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-12-10"
+  },
+  {
+    "article": "onedrive-change-edit-to-view",
+    "image": "assets/onedrive-change-edit-to-view/link-audience-menu.png",
+    "reference": "https://support.microsoft.com/en-us/onedrive/media/file-link-settings-scope-picker.png",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · OneDrive 웹 회사·학교 계정 링크 설정 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-12-10"
+  },
+  {
+    "article": "outlook-auto-move-sender-rule",
+    "image": "assets/outlook-auto-move-sender-rule/rule-editor.png",
+    "reference": "https://support.microsoft.com/en-us/outlook/media/owa-createruledialog.png",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · 새 Outlook for Windows 규칙 설정 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-12-11"
+  },
+  {
+    "article": "outlook-auto-move-sender-rule",
+    "image": "assets/outlook-auto-move-sender-rule/rule-list.png",
+    "reference": "https://support.microsoft.com/en-us/outlook/media/enable-disable-rule.png",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · 새 Outlook for Windows 규칙 목록 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-12-11"
+  },
+  {
+    "article": "windows-separate-work-with-virtual-desktops",
+    "image": "assets/windows-separate-work-with-virtual-desktops/task-view.png",
+    "reference": "https://support.microsoft.com/en-us/windows/media/win-tab.png",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Windows 11 작업 보기 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-12-12"
+  },
+  {
+    "article": "windows-separate-work-with-virtual-desktops",
+    "image": "assets/windows-separate-work-with-virtual-desktops/multiple-desktops.png",
+    "reference": "https://support.microsoft.com/en-us/windows/media/multiple-desktops.png",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Windows 11 여러 데스크톱 목록 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-12-12"
+  },
+  {
+    "article": "edge-organize-tabs-with-workspaces",
+    "image": "assets/edge-organize-tabs-with-workspaces/manage-workspaces.png",
+    "reference": "https://support.microsoft.com/en-us/edge/media/create-edge-workspace1.png",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Microsoft Edge 144 이상 작업 영역 관리 메뉴 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-12-14"
+  },
+  {
+    "article": "edge-organize-tabs-with-workspaces",
+    "image": "assets/edge-organize-tabs-with-workspaces/create-workspace.png",
+    "reference": "https://support.microsoft.com/en-us/edge/media/create-edge-workspace2.png",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Microsoft Edge 144 이상 새 작업 영역 메뉴 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-12-14"
+  },
+  {
+    "article": "edge-organize-tabs-with-workspaces",
+    "image": "assets/edge-organize-tabs-with-workspaces/name-workspace.png",
+    "reference": "https://support.microsoft.com/en-us/edge/media/create-edge-workspace3.png",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Microsoft Edge 144 이상 작업 영역 이름과 테마 설정 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-12-14"
+  },
+  {
+    "article": "windows-start-focus-session",
+    "image": "assets/windows-start-focus-session/focus.png",
+    "reference": "https://support.microsoft.com/en-us/windows/media/focus.png",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Windows 11 일정·알림 센터 집중 세션 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-12-16"
+  },
+  {
+    "article": "windows-start-focus-session",
+    "image": "assets/windows-start-focus-session/do-not-disturb.png",
+    "reference": "https://support.microsoft.com/en-us/windows/media/do-not-disturb.png",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Windows 11 알림 센터 방해 금지 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-12-16"
+  },
+  {
+    "article": "outlook-find-old-email-with-filters",
+    "image": "assets/outlook-find-old-email-with-filters/actual-search-bar.png",
+    "reference": "https://support.microsoft.com/en-us/outlook/media/outlookcom-preview-searchbar.png",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Outlook on the web 검색창 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-12-18"
+  },
+  {
+    "article": "outlook-find-old-email-with-filters",
+    "image": "assets/outlook-find-old-email-with-filters/actual-search-filters.png",
+    "reference": "https://support.microsoft.com/en-us/outlook/media/search-filters-in-owa-001.png",
+    "credit": "Microsoft 공식 도움말의 실제 화면 · Outlook on the web 검색 필터 · 영문 UI · 직접 촬영한 화면 아님",
+    "checked": "2026-12-18"
+  }
+]

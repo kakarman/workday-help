@@ -1,0 +1,752 @@
+[
+  {
+    "path": "design/apple-touch-icon.png",
+    "bytes": 6207,
+    "sha256": "d7c54686c915edd8b7939642b31bfbec52456e8ec3a6a547d6eb6780c883b319",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/apple-touch-icon.png"
+  },
+  {
+    "path": "design/brand-mark.png",
+    "bytes": 3940,
+    "sha256": "bd4dbc4805796f639052b579b201dbe01ef6140bd2c0da224ffb6411a0dcad27",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/brand-mark.png"
+  },
+  {
+    "path": "design/favicon.ico",
+    "bytes": 7154,
+    "sha256": "9216b513c14641441fca529bba02d4c85b146d66b0f6f75750b45df3cb473ddc",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/favicon.ico"
+  },
+  {
+    "path": "design/favicon.png",
+    "bytes": 3339,
+    "sha256": "e49219f2afd536b5e7d720d44fa1d1374d8c73efbf361551b1e3c65eecb1c2e9",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/favicon.png"
+  },
+  {
+    "path": "dist/assets/chrome-download-folder-problem.svg",
+    "bytes": 1074,
+    "sha256": "325ef858ddbad7cf81cb489e79a376842976d825d927d8fd08f25b765e270ccd",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/chrome-download-folder-problem.svg"
+  },
+  {
+    "path": "dist/assets/chrome-notifications-problem.svg",
+    "bytes": 1042,
+    "sha256": "c1181237ddc12c4c51138ce5471d3088db6b66808b83dbd2336d5fb64d9d7a37",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/chrome-notifications-problem.svg"
+  },
+  {
+    "path": "dist/assets/chrome-popup-problem.svg",
+    "bytes": 1050,
+    "sha256": "be07fed3c852e516d721f2efd5f793a732994201a369a4012b854c62ddd741bd",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/chrome-popup-problem.svg"
+  },
+  {
+    "path": "dist/assets/chromium-downloads-list.png",
+    "bytes": 27441,
+    "sha256": "d9c8c61cc5491e6caed2151fe4861fb0cd69308e2b6e20a42ecf9919dfdb6a6b",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/chromium-downloads-list.png"
+  },
+  {
+    "path": "dist/assets/chromium-downloads-top.png",
+    "bytes": 61900,
+    "sha256": "b72bcff325ec7ccaf91e0b53647acdca43cfd5f559c22a0c4131c703985c75b4",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/chromium-downloads-top.png"
+  },
+  {
+    "path": "dist/assets/chromium-notifications-site-details.png",
+    "bytes": 89174,
+    "sha256": "58e220bcc40f952597fe03afbf330105641d118c31928601ca27e2c858ce2f8d",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/chromium-notifications-site-details.png"
+  },
+  {
+    "path": "dist/assets/chromium-notifications-top.png",
+    "bytes": 78043,
+    "sha256": "f9fa7853476866e5935b63c70f4ada00f0d5d9c441b60da564fe2b5ec0094f54",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/chromium-notifications-top.png"
+  },
+  {
+    "path": "dist/assets/chromium-popups-dialog.png",
+    "bytes": 74814,
+    "sha256": "40a00085fd080e8bd19b7bccb50d4a56f961c24dde0758408674c126d76286ab",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/chromium-popups-dialog.png"
+  },
+  {
+    "path": "dist/assets/chromium-popups-top.png",
+    "bytes": 84300,
+    "sha256": "8a0e87dfc94d70076d815e451145a2900b76e9531b6c272fc052be3284c97d92",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/chromium-popups-top.png"
+  },
+  {
+    "path": "dist/assets/edge-organize-tabs-with-workspaces/create-workspace.png",
+    "bytes": 45290,
+    "sha256": "d8e14e0d9daf4706cf4d8cd6a1cb67e945cefdbaae56c96355f6c2572374112c",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/edge-organize-tabs-with-workspaces/create-workspace.png"
+  },
+  {
+    "path": "dist/assets/edge-organize-tabs-with-workspaces/manage-workspaces.png",
+    "bytes": 37659,
+    "sha256": "35256204b03540f512d604dc2a6bc2cb4cd1197f5ac64ebcc2f99216d34ad4df",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/edge-organize-tabs-with-workspaces/manage-workspaces.png"
+  },
+  {
+    "path": "dist/assets/edge-organize-tabs-with-workspaces/name-workspace.png",
+    "bytes": 106689,
+    "sha256": "5b56145fc2e23870b801a07de2830fb598ade38bdf6e16e4cfc13e99aaad6593",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/edge-organize-tabs-with-workspaces/name-workspace.png"
+  },
+  {
+    "path": "dist/assets/edge-organize-tabs-with-workspaces/problem-comic.png",
+    "bytes": 1672583,
+    "sha256": "1e7eab4964874e3ef29da2e56606215b1e70d3862430af83d43b377d8a31fed7",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/edge-organize-tabs-with-workspaces/problem-comic.png"
+  },
+  {
+    "path": "dist/assets/edge-page-zoom-official.png",
+    "bytes": 43782,
+    "sha256": "255cbedc0058b88c169c81ffac41265f268977047df526678595bdc73ebf840e",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/edge-page-zoom-official.png"
+  },
+  {
+    "path": "dist/assets/edge-print-webpage/background-graphics-option.png",
+    "bytes": 6693,
+    "sha256": "e4eb0c0cb9ecf702a3a9a94b459b058adf76245113d27e388d717fd6ab6fd1c9",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/edge-print-webpage/background-graphics-option.png"
+  },
+  {
+    "path": "dist/assets/edge-print-webpage/headers-footers-option.png",
+    "bytes": 6753,
+    "sha256": "c59c65746c218355ea50d477ebabb9d65022b7211f521fc6f4f52982cee94daa",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/edge-print-webpage/headers-footers-option.png"
+  },
+  {
+    "path": "dist/assets/edge-print-webpage/problem-comic.png",
+    "bytes": 1702398,
+    "sha256": "ec90c64480c12378b66d67987dd28aba4a31c85117b8b75840014d7e837ae2a6",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/edge-print-webpage/problem-comic.png"
+  },
+  {
+    "path": "dist/assets/edge-reading-comic.png",
+    "bytes": 1403843,
+    "sha256": "302ba7b877b808ffb6ae6a1e2685b100d3c889027b144a5fdd3887cbd560ccf4",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/edge-reading-comic.png"
+  },
+  {
+    "path": "dist/assets/edge-reading-mode-font-official.png",
+    "bytes": 90285,
+    "sha256": "704d22f7c807abb281e5266b81ee224850d459f93794fe89a101b606af8feb07",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/edge-reading-mode-font-official.png"
+  },
+  {
+    "path": "dist/assets/excel-csv-data-menu-official.png",
+    "bytes": 77389,
+    "sha256": "f376dc18e5cb23b7e0011b11a95eb703f9f504ef2c146b289b65d32d2c291d62",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/excel-csv-data-menu-official.png"
+  },
+  {
+    "path": "dist/assets/excel-csv-encoding-problem.svg",
+    "bytes": 1649,
+    "sha256": "cfec2f79c82e47794ab7462656f00ce5b7754f58d04ca7c77f34779d5d8415c7",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/excel-csv-encoding-problem.svg"
+  },
+  {
+    "path": "dist/assets/excel-csv-search-official.png",
+    "bytes": 26929,
+    "sha256": "94f2c98496659aa4cfcdbccabfbeb6bb801cb0423abf8d589aef27924bf6942b",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/excel-csv-search-official.png"
+  },
+  {
+    "path": "dist/assets/excel-fitto-dialog.png",
+    "bytes": 25890,
+    "sha256": "16d07f900bbfc3374594473d921e140fdb45108f8cee87f86c8d5e4fe7dfaba7",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/excel-fitto-dialog.png"
+  },
+  {
+    "path": "dist/assets/excel-highlight-duplicate-values/conditional-formatting-menu.png",
+    "bytes": 41325,
+    "sha256": "5d025106ee71e7bffb88b894da3968e94c3a0118b7bd7231107195d40ffb503c",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/excel-highlight-duplicate-values/conditional-formatting-menu.png"
+  },
+  {
+    "path": "dist/assets/excel-highlight-duplicate-values/duplicate-values-dialog.png",
+    "bytes": 22624,
+    "sha256": "b628339e560119b1373fe90b2043e2fd6d200472c6cbadc51687c2a88c20907d",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/excel-highlight-duplicate-values/duplicate-values-dialog.png"
+  },
+  {
+    "path": "dist/assets/excel-highlight-duplicate-values/problem-comic.png",
+    "bytes": 1432238,
+    "sha256": "98a5b25d13b89e17b9e91d3167b724720bfba8aa7419d644c427d014b36069da",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/excel-highlight-duplicate-values/problem-comic.png"
+  },
+  {
+    "path": "dist/assets/excel-leading-zero-problem.svg",
+    "bytes": 1625,
+    "sha256": "ae0a5b1482cde1af34717a19cedeb0285296b9ef266d3ca1807f3f991a8cb429",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/excel-leading-zero-problem.svg"
+  },
+  {
+    "path": "dist/assets/excel-line-break-comic.png",
+    "bytes": 2981312,
+    "sha256": "06029ad9966d84438c9d194f79e904d093450d4b788e883f22706a033d98e75d",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/excel-line-break-comic.png"
+  },
+  {
+    "path": "dist/assets/excel-print-comic.png",
+    "bytes": 2707948,
+    "sha256": "11903bc78c59724d7e1ae68e7ee91c6686e2c1be538606b6b2b8a4c0ae8b4011",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/excel-print-comic.png"
+  },
+  {
+    "path": "dist/assets/excel-rowheight-official.png",
+    "bytes": 22075,
+    "sha256": "2cdde0bbae0dcdd890cd1773561500a73989dfff51a6f758363d3035bde45b98",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/excel-rowheight-official.png"
+  },
+  {
+    "path": "dist/assets/excel-split-text-to-columns/problem-comic.png",
+    "bytes": 1635581,
+    "sha256": "f9355cbf0989cd9d8787100ea41fbdbb0b20c49cc15b28afe121a6439b537855",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/excel-split-text-to-columns/problem-comic.png"
+  },
+  {
+    "path": "dist/assets/excel-split-text-to-columns/split-options.png",
+    "bytes": 16524,
+    "sha256": "f5d85fac9f2489c4fc9d6be811ff49b5ad4f98feec1df9315d800503f652f6f6",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/excel-split-text-to-columns/split-options.png"
+  },
+  {
+    "path": "dist/assets/excel-split-text-to-columns/split-results.png",
+    "bytes": 7319,
+    "sha256": "cdea53d6718cbedf9fe64ddb6e17d655233d74f05b17b17f7a1c780d52421c8b",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/excel-split-text-to-columns/split-results.png"
+  },
+  {
+    "path": "dist/assets/excel-wrap-text-official.png",
+    "bytes": 7162,
+    "sha256": "9d87ce52327c193716bb3247922e2b044c2d5689a4d2eb24b6888190adb55246",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/excel-wrap-text-official.png"
+  },
+  {
+    "path": "dist/assets/excel-zero-before-official.png",
+    "bytes": 13973,
+    "sha256": "3dcafc2a67015597c9ae07318685612a8ed7febb34ca08a215610370da90fc9c",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/excel-zero-before-official.png"
+  },
+  {
+    "path": "dist/assets/excel-zero-text-official.png",
+    "bytes": 16511,
+    "sha256": "2daf1999140135131a104b32dcd204b625892738faa23f214a1f735da26dffe0",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/excel-zero-text-official.png"
+  },
+  {
+    "path": "dist/assets/excel2016-scaletofit.png",
+    "bytes": 15818,
+    "sha256": "98dbe18a271dea790dcdbc80d849347f70b3ce41812a3cbe2ce87889af72786d",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/excel2016-scaletofit.png"
+  },
+  {
+    "path": "dist/assets/file-explorer-privacy-options-official.jpg",
+    "bytes": 33476,
+    "sha256": "5517fa7c77e193cc5905e9207480ed231f1c707da98ae8183421960a79720587",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/file-explorer-privacy-options-official.jpg"
+  },
+  {
+    "path": "dist/assets/file-explorer-recents-comic.png",
+    "bytes": 1404125,
+    "sha256": "a745a6a47f0cc14847917002553a870a7b42cd1980f20986fb6e6f16e104146e",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/file-explorer-recents-comic.png"
+  },
+  {
+    "path": "dist/assets/file-explorer-remove-recent-official.jpg",
+    "bytes": 21089,
+    "sha256": "8a48bd380147d5fee7f4d9f1728d6cbc280d7b89e9beee5f0053c49b6a15d78a",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/file-explorer-remove-recent-official.jpg"
+  },
+  {
+    "path": "dist/assets/header-guide.png",
+    "bytes": 2072545,
+    "sha256": "e318ef79ca704be269a4a3129211640e91a0c8ab2b2b362be8f9c165bc6cdd3e",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/header-guide.png"
+  },
+  {
+    "path": "dist/assets/office-comics.png",
+    "bytes": 3467042,
+    "sha256": "c0bfe46592e67002ea94a49b05dc8e977a9b55458e8fcc4b0c5690834ef9f477",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/office-comics.png"
+  },
+  {
+    "path": "dist/assets/onedrive-change-edit-to-view/link-audience-menu.png",
+    "bytes": 477450,
+    "sha256": "614d295c46db1665e094b09973d6f668f9ac2da30c24b4e3c0e99c8bee651f1d",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/onedrive-change-edit-to-view/link-audience-menu.png"
+  },
+  {
+    "path": "dist/assets/onedrive-change-edit-to-view/person-permission-menu.png",
+    "bytes": 480104,
+    "sha256": "0d5fc834f7a783921d367879e1cbffda430ad08f36c165e5c054262fad4fb98f",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/onedrive-change-edit-to-view/person-permission-menu.png"
+  },
+  {
+    "path": "dist/assets/onedrive-change-edit-to-view/problem-comic.png",
+    "bytes": 1657708,
+    "sha256": "a788fad5cac29bb32e8b72f0cece45d9ff7f38d9b80a8bf934966b711902e733",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/onedrive-change-edit-to-view/problem-comic.png"
+  },
+  {
+    "path": "dist/assets/onedrive-restore-file-version/file-explorer-menu.png",
+    "bytes": 7907,
+    "sha256": "e1de66bafcfebc4566fafb734647f6adfdc83e910aab9992d206824e71237ed2",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/onedrive-restore-file-version/file-explorer-menu.png"
+  },
+  {
+    "path": "dist/assets/onedrive-restore-file-version/problem-comic.png",
+    "bytes": 1529619,
+    "sha256": "c3dd7c527846296687fdbb7378f92ac8d843e0da0bdb4e264d70b637704781a3",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/onedrive-restore-file-version/problem-comic.png"
+  },
+  {
+    "path": "dist/assets/onedrive-restore-file-version/version-history-pane.png",
+    "bytes": 21738,
+    "sha256": "fefb9255b92fd5aed76f75e904fb619a9ec79c7e5dad6993d58b3dbd399c0392",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/onedrive-restore-file-version/version-history-pane.png"
+  },
+  {
+    "path": "dist/assets/outlook-attachment-link-comic.png",
+    "bytes": 1644783,
+    "sha256": "9bd688dfebb61b9bd3f19b6ed8d4d929db90b1694f56482d0d4f1ae48ab223fb",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/outlook-attachment-link-comic.png"
+  },
+  {
+    "path": "dist/assets/outlook-auto-move-sender-rule/problem-comic.png",
+    "bytes": 1574076,
+    "sha256": "4e2912323be17ab5513d123793f68f810c4854c7a48a50bddd6b595dbef6a95f",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/outlook-auto-move-sender-rule/problem-comic.png"
+  },
+  {
+    "path": "dist/assets/outlook-auto-move-sender-rule/rule-editor.png",
+    "bytes": 8254,
+    "sha256": "eb50c6ccba723e7000eff85fc32dfab050fc18404f21e5c0809925b0f6954b4e",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/outlook-auto-move-sender-rule/rule-editor.png"
+  },
+  {
+    "path": "dist/assets/outlook-auto-move-sender-rule/rule-list.png",
+    "bytes": 25181,
+    "sha256": "16f63c050801bde9f93182553c151f0894784f0a8ca6e3681678cc66326abeed",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/outlook-auto-move-sender-rule/rule-list.png"
+  },
+  {
+    "path": "dist/assets/outlook-automatic-replies/automatic-replies-button.png",
+    "bytes": 113212,
+    "sha256": "898f4fc0c32a7b1fd9d3908f35cb8d91f4280455f7f067baeb33fa29d29da4c6",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/outlook-automatic-replies/automatic-replies-button.png"
+  },
+  {
+    "path": "dist/assets/outlook-automatic-replies/automatic-replies-dialog.png",
+    "bytes": 8985,
+    "sha256": "819da9c15ea0120a7403a419a1e6cff4c88cdf7747c584cef98846ea88b49a8e",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/outlook-automatic-replies/automatic-replies-dialog.png"
+  },
+  {
+    "path": "dist/assets/outlook-automatic-replies/problem-comic.png",
+    "bytes": 1633652,
+    "sha256": "b5ce40d6a6e1ea6ad31707e0e2542c5d2d847c92d4b8f78944e51483f1fd7865",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/outlook-automatic-replies/problem-comic.png"
+  },
+  {
+    "path": "dist/assets/outlook-find-old-email-with-filters/actual-search-bar.png",
+    "bytes": 22228,
+    "sha256": "e56d64b6cef4f42c58f5e98a267173bdb234f33604daa4fc5a2c4963d3b5bfe0",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/outlook-find-old-email-with-filters/actual-search-bar.png"
+  },
+  {
+    "path": "dist/assets/outlook-find-old-email-with-filters/actual-search-filters.png",
+    "bytes": 4890,
+    "sha256": "dc0c785a52fa503e1e7180272055e384d096808448524bf7d17732f16871d78e",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/outlook-find-old-email-with-filters/actual-search-filters.png"
+  },
+  {
+    "path": "dist/assets/outlook-find-old-email-with-filters/problem-comic.png",
+    "bytes": 1562464,
+    "sha256": "b92b3d882a7ea8f743e474d8a5af596c0a5677c96a8fee5f17627e20d1635df8",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/outlook-find-old-email-with-filters/problem-comic.png"
+  },
+  {
+    "path": "dist/assets/outlook-follow-up-reminder/follow-up-custom.jpg",
+    "bytes": 70188,
+    "sha256": "3446a70fe9da2d419849248e9a8343bc210305217f023be357b8ca089dff8984",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/outlook-follow-up-reminder/follow-up-custom.jpg"
+  },
+  {
+    "path": "dist/assets/outlook-follow-up-reminder/follow-up-menu.jpg",
+    "bytes": 18220,
+    "sha256": "c94c6aede3ff38c00229d30866d963286981c1258d669e9febabeb3e17140762",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/outlook-follow-up-reminder/follow-up-menu.jpg"
+  },
+  {
+    "path": "dist/assets/outlook-follow-up-reminder/problem-comic.png",
+    "bytes": 1784477,
+    "sha256": "f61873a97f50f9ae4e840fff3dbe324273527b8849f6250191ecaae8642e6ef0",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/outlook-follow-up-reminder/problem-comic.png"
+  },
+  {
+    "path": "dist/assets/outlook-link-permissions-official.jpg",
+    "bytes": 30582,
+    "sha256": "506b09bd4f53a85a99a7cbeb7c7bb6d0e65f942d00d136283de87081b0e470ac",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/outlook-link-permissions-official.jpg"
+  },
+  {
+    "path": "dist/assets/outlook-recall-comic.png",
+    "bytes": 1837878,
+    "sha256": "40f82794ca34a50dfefeca4fcf4370d2393e0973ee1cc57f0d4797ca659c3819",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/outlook-recall-comic.png"
+  },
+  {
+    "path": "dist/assets/outlook-recall-dialog-official.png",
+    "bytes": 10846,
+    "sha256": "9a42090252db91d262e0342f384efdb26058a61f5985b0c93b91a094d0bbfcee",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/outlook-recall-dialog-official.png"
+  },
+  {
+    "path": "dist/assets/outlook-recall-menu-official.png",
+    "bytes": 42311,
+    "sha256": "c7a5de269a452953cf2b9661a8e16f50a3c90ce1db58fdaa4dc5b16bfb859efb",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/outlook-recall-menu-official.png"
+  },
+  {
+    "path": "dist/assets/outlook-schedule-send/problem-comic.png",
+    "bytes": 1619069,
+    "sha256": "48d5a5a2f1b7048a977ebf65c0bd82b3e5eee47825c953b081b36b996ddded7e",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/outlook-schedule-send/problem-comic.png"
+  },
+  {
+    "path": "dist/assets/outlook-schedule-send/schedule-send-menu.png",
+    "bytes": 6429,
+    "sha256": "832f2ad76602d7177bff1f5b99996982525bde178b80ec207ebf32bb64e36dbe",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/outlook-schedule-send/schedule-send-menu.png"
+  },
+  {
+    "path": "dist/assets/outlook-schedule-send/schedule-send-time.png",
+    "bytes": 22610,
+    "sha256": "9992528f25314714d67ac323a12b5920678d9065e001181ee108e73effb11a2e",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/outlook-schedule-send/schedule-send-time.png"
+  },
+  {
+    "path": "dist/assets/outlook-upload-onedrive-official.jpg",
+    "bytes": 14035,
+    "sha256": "1a5e4b38d95f4744bcedbcfad396fb8cc3b1d69bbd67961ac9d1ceb7fc3fba00",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/outlook-upload-onedrive-official.jpg"
+  },
+  {
+    "path": "dist/assets/powerpoint-compress-pictures/compress-pictures-dialog.png",
+    "bytes": 12739,
+    "sha256": "5940231dbe484407bab614545d3cd587d7db873c04495597c6111a4cccbe1634",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/powerpoint-compress-pictures/compress-pictures-dialog.png"
+  },
+  {
+    "path": "dist/assets/powerpoint-compress-pictures/image-size-quality.png",
+    "bytes": 7015,
+    "sha256": "1a0cf8d52e2f7802558632034c3c0d77848a38770bc92ac2fe328f59d0f49c8d",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/powerpoint-compress-pictures/image-size-quality.png"
+  },
+  {
+    "path": "dist/assets/powerpoint-compress-pictures/problem-comic.png",
+    "bytes": 1510627,
+    "sha256": "12387d4f7a79d2249bfa7a17d443506647eb34d07a8b248d3663deace7728c2e",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/powerpoint-compress-pictures/problem-comic.png"
+  },
+  {
+    "path": "dist/assets/powerpoint-normal-notes-official.png",
+    "bytes": 120907,
+    "sha256": "5e3d69fe2158a03a689002ba0ad01cfcb39cc1de771263ccaf4532b98e83b9a0",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/powerpoint-normal-notes-official.png"
+  },
+  {
+    "path": "dist/assets/powerpoint-notes-page-official.png",
+    "bytes": 111239,
+    "sha256": "a38c2599cc032887afc50b5dfd63b1624996fdf50d641023d024b972fc5178fa",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/powerpoint-notes-page-official.png"
+  },
+  {
+    "path": "dist/assets/powerpoint-notes-print-comic.png",
+    "bytes": 1432631,
+    "sha256": "f37aa3203dec5d64dfa1d5c45c546f359817d613328f9ae40655bba8bc889b81",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/powerpoint-notes-print-comic.png"
+  },
+  {
+    "path": "dist/assets/powerpoint-presenter-view/presenter-view.png",
+    "bytes": 31009,
+    "sha256": "84d176e24c744604c8375fb0a0cc0b084138011b37ed8677a3198a2dd1f6867c",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/powerpoint-presenter-view/presenter-view.png"
+  },
+  {
+    "path": "dist/assets/powerpoint-presenter-view/problem-comic.png",
+    "bytes": 1661706,
+    "sha256": "3a7fb193d74c2440820591a56ca6e5d82c2fc807752dd3863ffac5175a3c541e",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/powerpoint-presenter-view/problem-comic.png"
+  },
+  {
+    "path": "dist/assets/powerpoint-presenter-view/use-presenter-view.png",
+    "bytes": 12828,
+    "sha256": "5618f58f334ae63110dbaeb62d8521e11e1ab6d1861b8a6b8c9934224749e1d3",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/powerpoint-presenter-view/use-presenter-view.png"
+  },
+  {
+    "path": "dist/assets/snipping-tool-mode-official.png",
+    "bytes": 35806,
+    "sha256": "0f690a0065e70d98dafe822ffc2283fd4666773f335523048cd9a9dc534b70a3",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/snipping-tool-mode-official.png"
+  },
+  {
+    "path": "dist/assets/snipping-tool-opened-official.png",
+    "bytes": 29309,
+    "sha256": "5bc1a3d59468cce85da49e60766329b9d13ac6e2c9e18d54546b12a4fb1080a8",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/snipping-tool-opened-official.png"
+  },
+  {
+    "path": "dist/assets/windows-delay-screenshot/problem-comic.png",
+    "bytes": 1670411,
+    "sha256": "65a74cdc3e6f937c57713922467b9ac087856138caf9528f4cb4ee67bf5d6c58",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/windows-delay-screenshot/problem-comic.png"
+  },
+  {
+    "path": "dist/assets/windows-delay-screenshot/snipping-tool-mode.png",
+    "bytes": 35806,
+    "sha256": "0f690a0065e70d98dafe822ffc2283fd4666773f335523048cd9a9dc534b70a3",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/windows-delay-screenshot/snipping-tool-mode.png"
+  },
+  {
+    "path": "dist/assets/windows-delay-screenshot/snipping-tool-opened.png",
+    "bytes": 29309,
+    "sha256": "5bc1a3d59468cce85da49e60766329b9d13ac6e2c9e18d54546b12a4fb1080a8",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/windows-delay-screenshot/snipping-tool-opened.png"
+  },
+  {
+    "path": "dist/assets/windows-file-extensions-comic.png",
+    "bytes": 3056351,
+    "sha256": "3cd886d6be5429fdf4a0c7e57043f595c5bd5a31b64bafe035625b8dfced2c65",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/windows-file-extensions-comic.png"
+  },
+  {
+    "path": "dist/assets/windows-pin-folder-quick-access/file-explorer-known-folders.png",
+    "bytes": 61463,
+    "sha256": "83cea5ccc14fed7b8f484f1952a433af87968ae17606e474331bca7c64be10db",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/windows-pin-folder-quick-access/file-explorer-known-folders.png"
+  },
+  {
+    "path": "dist/assets/windows-pin-folder-quick-access/pin-to-quick-access.png",
+    "bytes": 25669,
+    "sha256": "ddd7c10e1d3179ed1452a3b760c9e5bf8a36e3cf80a7b4d4047e8a160db9b844",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/windows-pin-folder-quick-access/pin-to-quick-access.png"
+  },
+  {
+    "path": "dist/assets/windows-pin-folder-quick-access/problem-comic.png",
+    "bytes": 1651522,
+    "sha256": "0aac33c4f1c9a5cc903571879f831dc2e7918d148510d89566f2dec966e43ace",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/windows-pin-folder-quick-access/problem-comic.png"
+  },
+  {
+    "path": "dist/assets/windows-screenshot-location-comic.png",
+    "bytes": 1420332,
+    "sha256": "bded7257dbb1103e5f50cd5de62e1abf2d50c75852ff175032feb99653111e97",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/windows-screenshot-location-comic.png"
+  },
+  {
+    "path": "dist/assets/windows-separate-work-with-virtual-desktops/multiple-desktops.png",
+    "bytes": 397842,
+    "sha256": "a582ac3d5ac147f668cab9ec23474ca8617c7d447905bc0bf93d9c7d6a7158f6",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/windows-separate-work-with-virtual-desktops/multiple-desktops.png"
+  },
+  {
+    "path": "dist/assets/windows-separate-work-with-virtual-desktops/problem-comic.png",
+    "bytes": 1912138,
+    "sha256": "eddf6dc402e58b8551be1c8fac2f081aa76cd333766f6cbc81e1c98bf96e14bd",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/windows-separate-work-with-virtual-desktops/problem-comic.png"
+  },
+  {
+    "path": "dist/assets/windows-separate-work-with-virtual-desktops/task-view.png",
+    "bytes": 374061,
+    "sha256": "844c1c97de9a6c8cc44304e2d3905982bd655559a8f826bbb4aa049bae122607",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/windows-separate-work-with-virtual-desktops/task-view.png"
+  },
+  {
+    "path": "dist/assets/windows-snap-side-by-side/problem-comic.png",
+    "bytes": 1925240,
+    "sha256": "0ba041a7e5f88382bbb35c440583aef5944d31d53e1afaa6ff20c149fb66ee5e",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/windows-snap-side-by-side/problem-comic.png"
+  },
+  {
+    "path": "dist/assets/windows-snap-side-by-side/snap-assist.png",
+    "bytes": 297789,
+    "sha256": "e744b8d947e5b0c1ec3ebcf926e9990c32a187d03dd1630f00685c73c84ece3a",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/windows-snap-side-by-side/snap-assist.png"
+  },
+  {
+    "path": "dist/assets/windows-snap-side-by-side/snap-flyout.png",
+    "bytes": 202984,
+    "sha256": "3e146c51e69553d69ca5b7c91d3d8f0ddbc913f064a20a22c8869b3206e18473",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/windows-snap-side-by-side/snap-flyout.png"
+  },
+  {
+    "path": "dist/assets/windows-start-focus-session/do-not-disturb.png",
+    "bytes": 139182,
+    "sha256": "a5f4ce8c21bfab5d212960158144897abe078a45af936bb36e76561970cff7ba",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/windows-start-focus-session/do-not-disturb.png"
+  },
+  {
+    "path": "dist/assets/windows-start-focus-session/focus.png",
+    "bytes": 245171,
+    "sha256": "d0120386d4fc08f64ab6659d6244dc9ab89936deca32583e366af38c1f34f037",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/windows-start-focus-session/focus.png"
+  },
+  {
+    "path": "dist/assets/windows-start-focus-session/problem-comic.png",
+    "bytes": 1642005,
+    "sha256": "3b5242ecb8a0ba25b631acbfd803f75ffb97a42c0afedae5eda261259c85ddda",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/windows-start-focus-session/problem-comic.png"
+  },
+  {
+    "path": "dist/assets/windows10-file-extensions-official.png",
+    "bytes": 32927,
+    "sha256": "f74fd6543744e13a287f48821430a86d199da12b18f161cc2091f2d3dc995d5f",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/windows10-file-extensions-official.png"
+  },
+  {
+    "path": "dist/assets/windows11-file-extensions-official.png",
+    "bytes": 113373,
+    "sha256": "cb3c4408c0e729cd2a97a81217684b9b9a06a6fccea86ee67828c94d3abdf066",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/windows11-file-extensions-official.png"
+  },
+  {
+    "path": "dist/assets/word-accept-tracked-changes/accept-reject.png",
+    "bytes": 19897,
+    "sha256": "069832bbbbbb26a2a2ce23fb424e4c8021e07ba63f3d2e923719a5e1c2554690",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/word-accept-tracked-changes/accept-reject.png"
+  },
+  {
+    "path": "dist/assets/word-accept-tracked-changes/markup-view.png",
+    "bytes": 11000,
+    "sha256": "fa9283ed699c5651e12702e13b475bb6c388e8db9e97a45ec92c1a8b35fe32eb",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/word-accept-tracked-changes/markup-view.png"
+  },
+  {
+    "path": "dist/assets/word-accept-tracked-changes/problem-comic.png",
+    "bytes": 1440153,
+    "sha256": "2334c90f16af19e43c8f7ca0492ca94a42ce6cd7d8a9cc0c0e883ba191c8672b",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/word-accept-tracked-changes/problem-comic.png"
+  },
+  {
+    "path": "dist/assets/word-blank-page-comic.png",
+    "bytes": 1682511,
+    "sha256": "ab412e084e35147dcd67d27b7aa10a2683d9423e783907f341bff31d97f4ebc9",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/word-blank-page-comic.png"
+  },
+  {
+    "path": "dist/assets/word-insert-screen-clipping/problem-comic.png",
+    "bytes": 1880338,
+    "sha256": "fbb682211eb47563a5df713eb4dee05ea31afa2eaea78c67af185148203a4729",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/word-insert-screen-clipping/problem-comic.png"
+  },
+  {
+    "path": "dist/assets/word-insert-screen-clipping/screenshot-button.png",
+    "bytes": 5432,
+    "sha256": "92306dc44e7904f5b8c6d561c1565600e64b2b7f7f0a6eb8574a8fa0a50ff143",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/word-insert-screen-clipping/screenshot-button.png"
+  },
+  {
+    "path": "dist/assets/word-insert-screen-clipping/screenshot-gallery.png",
+    "bytes": 13531,
+    "sha256": "93561016eb52417b52b8902aafb11f96c684aaecf870166e4f0cdaaca747a4b0",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/word-insert-screen-clipping/screenshot-gallery.png"
+  },
+  {
+    "path": "dist/assets/word-landscape-selected-pages/page-setup-selected-text.png",
+    "bytes": 2418,
+    "sha256": "79424c9b357d69a48cbddb55dd92fcb6a421503ba0459b1a81cdfee1fc7bd53f",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/word-landscape-selected-pages/page-setup-selected-text.png"
+  },
+  {
+    "path": "dist/assets/word-landscape-selected-pages/print-preview-landscape.png",
+    "bytes": 5860,
+    "sha256": "17399a1ca02b761aac2b3bfbbf7cdd0a4b57df6d0e6866fe890cb1f626056994",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/word-landscape-selected-pages/print-preview-landscape.png"
+  },
+  {
+    "path": "dist/assets/word-landscape-selected-pages/problem-comic.png",
+    "bytes": 1571414,
+    "sha256": "31410b30154dab3b2d2b0485f9789ae3b69a563a70180afbd3bd5f6842668e00",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/word-landscape-selected-pages/problem-comic.png"
+  },
+  {
+    "path": "dist/assets/word-page-break-desktop-official.png",
+    "bytes": 1799,
+    "sha256": "7747ca51edd18b27d960239e3a7e38552d87d65b30a522612ff7837b96de5150",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/word-page-break-desktop-official.png"
+  },
+  {
+    "path": "dist/assets/word-page-break-web-official.png",
+    "bytes": 1370,
+    "sha256": "ebc28be5986cf0c919e96d3de3ce3caf5f554ccf40f35b7f2c512ec77aae776a",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/word-page-break-web-official.png"
+  },
+  {
+    "path": "dist/assets/word-remove-first-page-header/different-first-page.png",
+    "bytes": 9613,
+    "sha256": "75f1c03fb876779133340a2f97b18192efb0f2c92cc045e4cd16b4ff677a01ef",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/word-remove-first-page-header/different-first-page.png"
+  },
+  {
+    "path": "dist/assets/word-remove-first-page-header/edit-header.png",
+    "bytes": 7960,
+    "sha256": "d4e8350179cd957dfa94ce053469534028c6bd00d82d172a1b80da6cf66d78c9",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/word-remove-first-page-header/edit-header.png"
+  },
+  {
+    "path": "dist/assets/word-remove-first-page-header/problem-comic.png",
+    "bytes": 1416343,
+    "sha256": "8d4e17546f71c139bae1687379b3c49b6042a52e81226ad8c798658e540c11cb",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/word-remove-first-page-header/problem-comic.png"
+  },
+  {
+    "path": "dist/assets/word-save-as-pdf-official.jpg",
+    "bytes": 21031,
+    "sha256": "12f053be546d88c0c08292fafcd3ad1d928a601dbd21aa9245b2e5368d4b0f5f",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/word-save-as-pdf-official.jpg"
+  },
+  {
+    "path": "dist/assets/word-save-pdf-comic.png",
+    "bytes": 1485807,
+    "sha256": "9ffc0c6535ea19b9a24d6915a223b9453a5d24073a6a9447e01f7cf678b998c2",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/word-save-pdf-comic.png"
+  },
+  {
+    "path": "dist/assets/word-web-open-desktop-official.png",
+    "bytes": 3442,
+    "sha256": "8ac65c3117c61d455fdfcaf85ba9a97af28a20808e9f863d790f51d6e11ad678",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/assets/word-web-open-desktop-official.png"
+  },
+  {
+    "path": "dist/examples/customer-codes.csv",
+    "bytes": 101,
+    "sha256": "5178e08a2e721669d458ecb90d3729bb47c44adfd19268486b2624d0abc43588",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/examples/customer-codes.csv"
+  },
+  {
+    "path": "dist/examples/korean-utf8-bom.csv",
+    "bytes": 101,
+    "sha256": "5178e08a2e721669d458ecb90d3729bb47c44adfd19268486b2624d0abc43588",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/examples/korean-utf8-bom.csv"
+  },
+  {
+    "path": "dist/examples/korean-utf8.csv",
+    "bytes": 98,
+    "sha256": "177516b6655e503b90b6fba0531e19b22b9a5b911374ec17b112517d33c5ebd9",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/examples/korean-utf8.csv"
+  },
+  {
+    "path": "dist/examples/practice-wide-order-list.xlsx",
+    "bytes": 2185,
+    "sha256": "f51531e5137ca4e9aeb7dfc5913045eeb40e482d64682768cf87dee123815e67",
+    "url": "https://workday-help-kgs.faircarrot2.chatgpt.site/examples/practice-wide-order-list.xlsx"
+  }
+]
