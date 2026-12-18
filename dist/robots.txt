@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://workday-help-kgs.faircarrot2.chatgpt.site/sitemap.xml
+Sitemap: https://workday-help.vercel.app/sitemap.xml

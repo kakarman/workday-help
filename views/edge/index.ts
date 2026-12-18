@@ -1,5 +1,5 @@
 // Public aggregate counter. Service credentials stay in Supabase runtime only.
-const ORIGIN='https://workday-help-kgs.faircarrot2.chatgpt.site';
+const ORIGIN='https://workday-help.vercel.app';
 const FALLBACK=["excel-leading-zero","excel-csv-encoding","chrome-download-folder","chrome-popup","chrome-notifications","excel-cell-line-break","excel-print-without-cutoff","windows-show-file-extensions","word-save-as-pdf","outlook-attachment-or-link","windows-screenshot-save-location"];
 let registry=new Set(FALLBACK),registryAt=0;
 async function slugs(){
