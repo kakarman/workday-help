@@ -262,5 +262,13 @@
     "checked": "2026-12-18",
     "source": "https://support.microsoft.com/en-us/outlook/search-mail-and-people-in-outlook-on-the-web",
     "execution": "정기 클라우드 게시 회차"
+  },
+  {
+    "cycle": "2026-12-19",
+    "slug": "excel-freeze-panes",
+    "title": "엑셀 표를 내릴 때 제목 행이 사라질 때 틀 고정하기",
+    "checked": "2026-12-19",
+    "source": "https://support.microsoft.com/en-us/excel/get-started/freeze-panes-to-lock-rows-and-columns",
+    "execution": "정기 클라우드 게시 회차 (안 A 정책: AI 만화 + 공식 메뉴 경로·단축키 카드)"
   }
 ]

@@ -214,5 +214,11 @@
     "status": "게시",
     "priority": 37,
     "slug": "outlook-find-old-email-with-filters"
+  },
+  {
+    "title": "Excel 표 스크롤 시 제목 행과 기준 열 틀 고정하기",
+    "status": "게시",
+    "priority": 38,
+    "slug": "excel-freeze-panes"
   }
 ]
