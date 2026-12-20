@@ -47,8 +47,9 @@
   },
   {
     "title": "Chrome PDF를 다운로드로 저장",
-    "status": "출처 조사 전 후보",
-    "priority": 9
+    "status": "게시",
+    "priority": 9,
+    "slug": "chrome-download-pdf-instead-of-opening"
   },
   {
     "title": "Google Docs 문서 버전 확인",

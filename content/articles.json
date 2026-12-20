@@ -4028,5 +4028,143 @@
       "Mac용 Excel 차이 포함",
       "공식 문서 기준"
     ]
+  },
+  {
+    "slug": "chrome-download-pdf-instead-of-opening",
+    "category": "브라우저",
+    "title": "Chrome에서 PDF가 새 탭으로만 열릴 때 바로 다운로드하기",
+    "description": "Chrome에서 PDF 링크를 눌렀을 때 브라우저 탭으로만 열릴 때 링크 바로 저장, PDF 문서 기본 동작 변경, 저장 위치 확인 및 자동 열기 해제 순서를 안내해요.",
+    "environment": "Google Chrome (Windows · Mac · Linux 데스크톱) · 공식 도움말 기준",
+    "source": "https://support.google.com/chrome/answer/95759?hl=en&co=GENIE.Platform%3DDesktop",
+    "checked": "2026-12-20",
+    "status": "published",
+    "verification": "Google Chrome 공식 고객센터 문서 3개 대조 (파일 다운로드하기 영문·한국어, PDF 관리하기, 관리 대상 브라우저 확인) · 실제 데스크톱 Chrome에서 직접 실행·촬영 전 · 안 A 정책 적용(AI 만화 + 공식 메뉴 경로·단축키 카드, 실제 화면 선택 미첨부)",
+    "problem": {
+      "title": "저장하려던 PDF를 눌렀는데 새 탭으로 열리기만 하나요?",
+      "text": "명세서나 증명서, 안내문 PDF를 폴더에 보관해야 할 때마다 브라우저 탭이 열리면 다시 저장 버튼을 눌러야 해서 번거로워요. 필요한 파일 한 건만 바로 저장하는 방법과 앞으로 PDF가 항상 파일로 내려받아지도록 바꾸는 설정을 함께 알아볼게요.",
+      "image": "assets/chrome-download-pdf-instead-of-opening/problem-comic.png",
+      "alt": "브라우저 새 탭에 빨간 문서 아이콘만 열려 당황하던 안경 쓴 신입 직장인이 문서에서 파란 다운로드 화살표를 거쳐 폴더로 저장되는 흐름을 보고 안도하는 두 칸 설명용 만화.",
+      "caption": "상황을 이해하기 위한 AI 제작 만화예요. 가상 인물과 가상 화면이며 실제 Google Chrome 화면이 아니에요."
+    },
+    "path_card": {
+      "title": "PDF 기본 동작을 다운로드로 바꾸기 · 다운로드 목록 단축키",
+      "environment": "Google Chrome (Windows · Mac · Linux 데스크톱)",
+      "steps": [
+        "더보기(⋮)",
+        "설정",
+        "개인 정보 보호 및 보안",
+        "사이트 설정",
+        "추가 콘텐츠 설정",
+        "PDF 문서",
+        "PDF 다운로드"
+      ],
+      "shortcuts": [
+        {
+          "label": "Windows · Linux 다운로드 목록 열기",
+          "keys": "Ctrl + J"
+        },
+        {
+          "label": "Mac 다운로드 목록 열기",
+          "keys": "Cmd + Shift + J"
+        }
+      ],
+      "note": "주소 표시줄에 chrome://settings/content/pdfDocuments 를 직접 입력해도 PDF 문서 설정 화면으로 바로 이동할 수 있어요.",
+      "source": "https://support.google.com/chrome/answer/95759?hl=ko&co=GENIE.Platform%3DDesktop",
+      "source_label": "Google Chrome 공식 고객센터(한국어) — 파일 다운로드하기"
+    },
+    "sections": [
+      {
+        "title": "필요한 PDF 한 건만 바로 파일로 저장해 주세요",
+        "items": [
+          "웹페이지에 PDF 링크가 보인다면 링크 위에서 마우스 오른쪽 버튼을 클릭해 주세요.",
+          "마우스 오른쪽 버튼 → 다른 이름으로 링크 저장을 선택해 저장할 폴더와 파일 이름을 지정하세요.",
+          "이미 Chrome PDF 뷰어 탭으로 열렸다면 위쪽 도구 모음의 다운로드 버튼을 눌러 파일로 저장하세요.",
+          "온라인 PDF 양식을 작성하거나 주석을 추가했다면 다운로드 → 변경사항 포함을 선택해 수정본을 보관하세요(원본만 필요하면 변경사항 제외, Chromebook은 저장 선택).",
+          "PC에 내려받지 않고 Google Drive에 보관하려면 시크릿 모드·게스트 프로필이 아닌 상태에서 PDF 뷰어 오른쪽 위의 Drive에 저장을 선택하면 돼요."
+        ]
+      },
+      {
+        "title": "앞으로 PDF가 항상 다운로드되도록 기본 설정을 바꿔 주세요",
+        "items": [
+          "Chrome 오른쪽 상단의 더보기(⋮) 버튼을 눌러 메뉴를 열어 주세요.",
+          "더보기(⋮) → 설정 → 개인 정보 보호 및 보안을 차례대로 선택해 주세요.",
+          "개인 정보 보호 및 보안 화면에서 사이트 설정 → 추가 콘텐츠 설정 → PDF 문서로 이동하세요.",
+          "PDF 문서 항목에서 PDF 다운로드를 선택해 링크를 열 때 기기로 바로 저장되도록 바꾸세요.",
+          "메뉴 단계를 건너뛰고 싶다면 주소 표시줄에 chrome://settings/content/pdfDocuments 를 입력해 Enter를 누르면 돼요.",
+          "나중에 다시 브라우저에서 바로 미리 보려면 같은 화면에서 Chrome에서 PDF 열기로 되돌리세요."
+        ]
+      },
+      {
+        "title": "저장 위치를 확인하거나 매번 폴더를 직접 골라 주세요",
+        "items": [
+          "오른쪽 상단 더보기(⋮) → 설정 → 다운로드 메뉴를 열어 주세요.",
+          "기본 저장 폴더를 바꾸고 싶다면 위치 항목 옆의 변경을 눌러 업무 폴더를 선택하세요.",
+          "파일마다 다른 폴더에 저장하고 싶다면 다운로드 전에 각 파일의 저장 위치 확인 옵션을 켜 두세요.",
+          "설정을 따로 바꾸지 않았다면 Windows 10 이상은 \\Users\\<username>\\Downloads, Mac은 /Users/<username>/Downloads, Linux는 /home/<username>/Downloads 폴더에 저장돼요."
+        ],
+        "path_card": {
+          "title": "기본 저장 폴더 변경 · 저장 위치 확인 켜기",
+          "environment": "Google Chrome (Windows · Mac · Linux 데스크톱)",
+          "steps": [
+            "더보기(⋮)",
+            "설정",
+            "다운로드"
+          ],
+          "note": "기본 위치를 바꾸지 않았다면 운영체제별 기본 Downloads 폴더에 파일이 저장됩니다.",
+          "source": "https://support.google.com/chrome/answer/95759?hl=ko&co=GENIE.Platform%3DDesktop",
+          "source_label": "Google Chrome 공식 고객센터(한국어) — 다운로드 위치 변경하기"
+        }
+      },
+      {
+        "title": "받은 PDF가 계속 자동으로 열릴 때 해제해 주세요",
+        "items": [
+          "다운로드가 끝난 뒤 주소 표시줄 옆의 최근 다운로드 기록(다운로드 트레이)을 열어 주세요.",
+          "목록에 표시된 PDF 파일 위에서 마우스 오른쪽 버튼을 클릭해 주세요.",
+          "해당 유형의 파일 항상 열기 항목에 체크가 되어 있다면 클릭해 선택을 해제하세요.",
+          "전체 내려받기 목록을 다시 보려면 더보기(⋮) → 다운로드를 누르거나 Windows·Linux는 Ctrl + J, Mac은 Cmd + Shift + J를 누르세요.",
+          "다운로드 내역에서 파일 오른쪽 삭제 버튼을 누르면 목록에서만 지워지고 컴퓨터에 저장된 실제 파일은 사라지지 않아요."
+        ]
+      },
+      {
+        "title": "설정이 바뀌지 않거나 잠겨 있을 때 점검해 주세요",
+        "items": [
+          "오른쪽 상단 더보기(⋮) 메뉴 맨 아래에 조직에서 관리 문구가 보이는지 확인해 주세요.",
+          "회사나 학교가 관리하는 브라우저라면 주소 표시줄에 chrome://management 또는 chrome://policy 를 입력해 적용된 정책을 확인하세요.",
+          "정책으로 설정이 고정돼 있다면 보안 설정을 임의로 풀지 말고 사내 전산 담당자에게 PDF 다운로드 설정 허용 여부를 문의해 주세요.",
+          "사이트에서 PDF 다운로드 대신 웹페이지 자체 인쇄나 별도 뷰어 창을 제공하는 경우 해당 페이지의 다운로드 버튼을 먼저 이용해 보세요.",
+          "Chrome 버전과 OS·표시 언어에 따라 메뉴 이름이 조금씩 다를 수 있어요."
+        ]
+      }
+    ],
+    "checks": [
+      "PDF 링크를 눌렀을 때 새 탭으로 열리지 않고 오른쪽 상단 주소 표시줄 옆에 다운로드 진행 아이콘이 나타나면 설정이 적용된 거예요.",
+      "다운로드가 끝난 뒤 다운로드 트레이나 Ctrl + J(Mac은 Cmd + Shift + J) 목록에서 방금 받은 PDF 파일 이름이 보이는지 확인하세요.",
+      "지정한 Downloads 또는 업무 폴더 안에 실제 .pdf 파일이 저장됐는지 열어 보세요.",
+      "다운로드 완료 직후 PDF가 의도치 않게 자동으로 열린다면 해당 유형의 파일 항상 열기 체크가 꺼져 있는지 다시 살펴보세요."
+    ],
+    "additional_sources": [
+      {
+        "url": "https://support.google.com/chrome/answer/95759?hl=ko&co=GENIE.Platform%3DDesktop",
+        "label": "파일 다운로드하기(한국어) — Google Chrome 고객센터"
+      },
+      {
+        "url": "https://support.google.com/chrome/answer/16215622?hl=ko&co=GENIE.Platform%3DDesktop",
+        "label": "Chrome에서 PDF 관리하기(한국어) — Google Chrome 고객센터"
+      },
+      {
+        "url": "https://support.google.com/chrome/answer/9281740?hl=ko&co=GENIE.Platform%3DDesktop",
+        "label": "Chrome 브라우저가 관리 대상인지 확인(한국어) — Google Chrome 고객센터"
+      }
+    ],
+    "lead": "거래명세서나 증명서, 사내 안내문처럼 보관해야 하는 PDF 링크를 눌렀는데 파일이 내려받아지지 않고 Chrome 새 탭에 바로 열려 당황할 때가 있어요. 필요한 한 건만 빠르게 저장하는 방법부터 앞으로 PDF가 항상 파일로 저장되도록 기본 설정을 바꾸는 방법까지 차례대로 정리해 드릴게요.",
+    "summary": "한 번만 저장하려면 PDF 링크에서 마우스 오른쪽 버튼 → 다른 이름으로 링크 저장을 누르세요. 매번 바로 다운로드하려면 더보기(⋮) → 설정 → 개인 정보 보호 및 보안 → 사이트 설정 → 추가 콘텐츠 설정 → PDF 문서에서 PDF 다운로드를 선택하면 됩니다.",
+    "share_image": "assets/chrome-download-pdf-instead-of-opening/problem-comic.png",
+    "published_at": "2026-12-20T11:02:39+09:00",
+    "modified_at": "2026-12-20T11:02:39+09:00",
+    "environment_badges": [
+      "Chrome 데스크톱",
+      "Windows·Mac 차이 포함",
+      "공식 문서 기준"
+    ]
   }
 ]
