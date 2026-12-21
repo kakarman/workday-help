@@ -221,5 +221,11 @@
     "status": "게시",
     "priority": 38,
     "slug": "excel-freeze-panes"
+  },
+  {
+    "title": "Windows 클립보드 기록으로 이전 복사 문구 붙여넣기",
+    "status": "게시",
+    "priority": 39,
+    "slug": "windows-clipboard-history"
   }
 ]
