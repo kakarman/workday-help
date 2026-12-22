@@ -227,5 +227,11 @@
     "status": "게시",
     "priority": 39,
     "slug": "windows-clipboard-history"
+  },
+  {
+    "title": "Windows에서 파일 압축 및 ZIP 압축 해제하기",
+    "status": "게시",
+    "priority": 40,
+    "slug": "windows-zip-and-unzip-files"
   }
 ]
