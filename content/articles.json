@@ -4306,5 +4306,140 @@
       "단축키·설정 안내",
       "공식 문서 기준"
     ]
+  },
+  {
+    "slug": "windows-zip-and-unzip-files",
+    "category": "파일·폴더",
+    "title": "여러 파일을 하나로 압축하거나 받은 ZIP 파일 압축을 풀어야 할 때",
+    "description": "Windows 파일 탐색기에서 여러 파일을 ZIP으로 압축해 묶거나 받은 압축 파일 전체·일부를 안전하게 푸는 방법, 지원 형식(ZIP·RAR·7z·TAR), 암호 파일 주의 사항을 공식 도움말 기준으로 정리했어요.",
+    "environment": "Windows 11 · Windows 10 · 공식 도움말 기준",
+    "source": "https://support.microsoft.com/ko-kr/windows/experience/storage-filemanagement/zip-and-unzip-files",
+    "checked": "2026-12-22",
+    "verification": "Microsoft 공식 지원 문서 3개 대조 (파일 압축 및 압축 해제 한국어·영문, Windows 바로 가기 키 한국어) · 실제 Windows PC에서 직접 실행·촬영 전 · 안 A 정책 적용(AI 만화 + 공식 메뉴 경로·단축키 카드, 실제 화면 선택 미첨부)",
+    "problem": {
+      "title": "파일이 여러 개라 묶어 보내야 하거나 압축 파일 안을 꺼내 써야 하나요?",
+      "text": "여러 파일을 한 번에 전달할 때는 ZIP 압축 폴더로 묶으면 정리가 편하고, 받은 압축 파일은 전체 또는 원하는 항목만 밖으로 꺼내야 작업하기 수월해요. Windows 기본 기능만으로 압축과 해제를 모두 처리할 수 있어요.",
+      "image": "assets/windows-zip-and-unzip-files/problem-comic.png",
+      "alt": "흩어진 문서들과 지퍼 달린 압축 폴더를 보며 막막해하던 안경 쓴 신입 직장인이 압축 폴더에서 문서들이 세 가지 색으로 깔끔하게 풀려 나오는 화면을 보며 안도하는 두 칸 설명용 만화.",
+      "caption": "상황을 이해하기 위한 AI 제작 만화예요. 가상 인물과 가상 화면이며 실제 Windows 화면이 아니에요."
+    },
+    "path_card": {
+      "title": "압축 파일(.zip) 전체 풀기",
+      "environment": "Windows 11 · Windows 10 (공식 도움말 기준)",
+      "steps": [
+        "파일 탐색기에서 압축 파일 찾기",
+        "마우스 오른쪽 단추 클릭",
+        "모두 추출... (또는 모두 압축 풀기)",
+        "안내에 따라 저장 위치 선택"
+      ],
+      "shortcuts": [
+        {
+          "label": "Windows · 파일 탐색기 열기",
+          "keys": "Windows 로고 키 + E"
+        },
+        {
+          "label": "Windows · 선택한 항목 메뉴 열기",
+          "keys": "Shift + F10"
+        },
+        {
+          "label": "Windows · 파일·폴더 이름 바꾸기",
+          "keys": "F2"
+        }
+      ],
+      "note": "Microsoft 한국어 공식 도움말에는 '모두 추출...'로 적혀 있으며, Windows 표시 버전과 언어에 따라 '모두 압축 풀기' 등으로 다르게 보일 수 있어요.",
+      "source": "https://support.microsoft.com/ko-kr/windows/experience/storage-filemanagement/zip-and-unzip-files",
+      "source_label": "Microsoft 공식 도움말(한국어) — 파일 압축 및 압축 해제"
+    },
+    "sections": [
+      {
+        "title": "받은 압축 파일 전체를 먼저 풀어 주세요",
+        "items": [
+          "Windows 로고 키 + E를 눌러 파일 탐색기를 열고, 받은 압축 폴더(.zip 등)가 있는 위치로 이동하세요.",
+          "압축 파일 안의 모든 내용을 한꺼번에 꺼내려면 파일을 마우스 오른쪽 단추로 클릭(또는 길게 누름) → 모두 추출...을 선택하세요.",
+          "Windows 표시 버전에 따라 메뉴 이름이 모두 압축 풀기처럼 조금 다르게 보일 수 있어요.",
+          "화면에 나오는 안내에 따라 압축을 풀 폴더 위치를 지정한 뒤 완료하면 일반 폴더처럼 바로 열고 편집할 수 있어요.",
+          "파일 탐색기에서 Ctrl + Shift + N을 눌러 새 폴더를 먼저 만들어 두면 여러 자료가 다른 파일과 섞이지 않고 깔끔하게 정리돼요."
+        ]
+      },
+      {
+        "title": "특정 파일 하나만 필요하면 끌어다 꺼내 주세요",
+        "items": [
+          "압축 파일 전체가 아니라 그 안의 문서 하나나 하위 폴더 하나만 필요할 때도 있어요.",
+          "먼저 압축 폴더를 두 번 클릭해 안의 목록을 열어 주세요.",
+          "필요한 파일이나 폴더 하나만 마우스로 잡아 바탕화면이나 작업 중인 일반 폴더로 끌어다 놓으세요.",
+          "새 위치로 빠져나온 파일은 일반 파일처럼 자유롭게 열거나 이름을 바꿔(F2) 사용하면 돼요."
+        ]
+      },
+      {
+        "title": "여러 파일을 하나의 ZIP 폴더로 압축해 주세요",
+        "items": [
+          "전달할 파일이나 폴더를 한 곳에 모은 뒤 파일 탐색기에서 압축할 항목을 선택하세요.",
+          "선택한 항목을 마우스 오른쪽 단추로 클릭 → 추가 옵션 표시 → 보내기 → 압축(ZIP) 폴더를 선택하세요.",
+          "같은 위치에 같은 이름의 새 ZIP 폴더가 자동으로 만들어져요.",
+          "보내는 목적에 맞는 이름으로 바꾸려면 새 ZIP 폴더를 선택한 뒤 F2를 누르거나 마우스 오른쪽 단추로 클릭 → 이름 바꾸기를 선택하세요.",
+          "이미 만들어 둔 압축 폴더에 파일을 더 넣고 싶다면 추가할 파일이나 폴더를 기존 ZIP 폴더 위로 끌어다 놓으면 돼요."
+        ],
+        "path_card": {
+          "title": "파일·폴더를 ZIP으로 압축하기",
+          "environment": "Windows 11 · Windows 10 (공식 도움말 기준)",
+          "steps": [
+            "압축할 파일·폴더 선택",
+            "마우스 오른쪽 단추 클릭",
+            "추가 옵션 표시",
+            "보내기",
+            "압축(ZIP) 폴더"
+          ],
+          "shortcuts": [
+            {
+              "label": "추가 옵션이 바로 보이는 메뉴 열기",
+              "keys": "Shift + 마우스 오른쪽 단추 클릭"
+            },
+            {
+              "label": "정리용 새 폴더 만들기",
+              "keys": "Ctrl + Shift + N"
+            }
+          ],
+          "note": "Microsoft 영문 공식 도움말의 'Show more options > Send to > Compressed (zipped) folder' 순서를 기준으로 정리했어요. Windows 10·11 버전에 따라 '추가 옵션 표시' 없이 바로 '보내기'가 보일 수 있어요.",
+          "source": "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/zip-and-unzip-files",
+          "source_label": "Microsoft 공식 도움말(영문) — Zip and unzip files"
+        }
+      },
+      {
+        "title": "지원 형식·용량·암호 주의 사항을 꼭 확인해 주세요",
+        "items": [
+          "지원 형식: Microsoft 공식 문서에 따르면 Windows 11 버전 24H2는 ZIP, RAR, 7z, TAR 압축 형식을 지원해요.",
+          "암호화된 파일 주의: 암호화된 파일을 일반 ZIP 폴더에 넣으면 압축을 풀 때 암호화가 해제돼 개인 정보나 민감한 정보가 실수로 공개될 수 있어요. Microsoft는 암호화된 파일을 압축하지 말라고 권장해요.",
+          "암호 걸린 압축 파일: Windows 11 버전 24H2는 여러 형식의 압축·해제를 지원하지만 암호가 설정된 보관 파일 작업은 지원하지 않아요.",
+          "암호 압축 파일이 꼭 필요할 때는 7-Zip이나 WinRAR 같은 타사 프로그램을 검토해야 해요. 회사 PC라면 보안 정책상 설치가 허용되는지 전산 담당자에게 먼저 문의하세요.",
+          "사진 용량 확인: JPEG 사진처럼 이미 높은 비율로 압축된 파일은 여러 장을 ZIP으로 묶어도 전체 크기가 원본 합계와 거의 비슷해요. 용량을 크게 줄이기보다 여러 장을 한 파일로 묶어 보내는 용도로 활용하세요."
+        ]
+      }
+    ],
+    "checks": [
+      "압축을 푼 폴더가 일반 폴더 아이콘으로 보이고, 안의 문서를 열어 수정·저장이 정상적으로 되는지 확인하세요.",
+      "특정 파일 하나만 끌어다 놓았을 때 새 위치에 해당 파일이 별도로 생성됐는지 살펴보세요.",
+      "새로 만든 ZIP 폴더의 이름과 크기가 의도한 대로 생성됐는지, 민감하거나 암호화된 파일이 섞이지 않았는지 점검하세요.",
+      "JPEG 사진만 묶었는데 용량이 거의 줄지 않았다면 정상 동작이니 파일 개수 정리 용도로 전달하세요."
+    ],
+    "additional_sources": [
+      {
+        "url": "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/zip-and-unzip-files",
+        "label": "Zip and unzip files(영문) — Microsoft Support"
+      },
+      {
+        "url": "https://support.microsoft.com/ko-kr/accessibility/windows/keyboard-shortcuts-in-windows",
+        "label": "Windows에서 바로 가기 키(한국어) — Microsoft Support"
+      }
+    ],
+    "lead": "거래처에 보낼 서류가 여러 개라 메일에 일일이 올리기 번거롭거나, 받은 압축 파일(.zip) 안의 자료를 꺼내 써야 할 때가 많아요. Windows 기본 기능만으로도 별도 프로그램 없이 파일을 압축하고 안전하게 풀 수 있어요.",
+    "summary": "압축을 풀 때는 파일을 마우스 오른쪽 단추로 클릭해 모두 추출(또는 모두 압축 풀기)을 선택하세요. 여러 파일을 하나로 묶을 때는 추가 옵션 표시 → 보내기 → 압축(ZIP) 폴더를 선택하면 됩니다.",
+    "share_image": "assets/windows-zip-and-unzip-files/problem-comic.png",
+    "published_at": "2026-12-22T11:13:36+09:00",
+    "modified_at": "2026-12-22T11:13:36+09:00",
+    "environment_badges": [
+      "Windows 11·10",
+      "파일 탐색기 안내",
+      "공식 문서 기준"
+    ]
   }
 ]
