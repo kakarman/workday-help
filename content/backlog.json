@@ -53,8 +53,9 @@
   },
   {
     "title": "Google Docs 문서 버전 확인",
-    "status": "출처 조사 전 후보",
-    "priority": 10
+    "status": "게시",
+    "priority": 10,
+    "slug": "google-docs-version-history"
   },
   {
     "title": "메일 첨부파일과 공유 링크 구분",
