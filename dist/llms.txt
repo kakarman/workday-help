@@ -20,6 +20,7 @@
 - [기본 PC](https://workday-help.vercel.app/pc-basics/): 기본 PC 사용법
 
 ## 업무 해결 가이드
+- [Google Docs에서 누가 문서를 고쳤는지 확인하고 이전 버전으로 되돌려야 할 때](https://workday-help.vercel.app/google-docs-version-history/): Google Docs(컴퓨터 웹)의 버전 기록에서 변경 이력을 확인하고 이전 버전을 복원하거나 사본으로 남기는 방법, 중요 시점에 버전 이름을 지정하는 요령(문서당 최대 40개), 권한·병합·Workspace 제한 사항을 공식 고객센터 기준으로 정리했어요.
 - [여러 파일을 하나로 압축하거나 받은 ZIP 파일 압축을 풀어야 할 때](https://workday-help.vercel.app/windows-zip-and-unzip-files/): Windows 파일 탐색기에서 여러 파일을 ZIP으로 압축해 묶거나 받은 압축 파일 전체·일부를 안전하게 푸는 방법, 지원 형식(ZIP·RAR·7z·TAR), 암호 파일 주의 사항을 공식 도움말 기준으로 정리했어요.
 - [방금 전에 복사한 문구를 다시 붙여넣고 싶을 때 Windows 클립보드 기록 켜기](https://workday-help.vercel.app/windows-clipboard-history/): 여러 문구를 번갈아 복사해 붙여넣을 때 이전 내용이 덮어씌워지지 않도록 Windows 클립보드 기록(Win + V)을 켜고 고정·삭제·동기화를 관리하는 순서를 안내해요.
 - [Chrome에서 PDF가 새 탭으로만 열릴 때 바로 다운로드하기](https://workday-help.vercel.app/chrome-download-pdf-instead-of-opening/): Chrome에서 PDF 링크를 눌렀을 때 브라우저 탭으로만 열릴 때 링크 바로 저장, PDF 문서 기본 동작 변경, 저장 위치 확인 및 자동 열기 해제 순서를 안내해요.
