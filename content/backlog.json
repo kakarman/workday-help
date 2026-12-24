@@ -234,5 +234,11 @@
     "status": "게시",
     "priority": 40,
     "slug": "windows-zip-and-unzip-files"
+  },
+  {
+    "title": "Gmail 자동 서명 만들기 및 관리하기",
+    "status": "게시",
+    "priority": 41,
+    "slug": "gmail-create-signature"
   }
 ]
