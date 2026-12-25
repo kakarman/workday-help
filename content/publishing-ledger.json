@@ -310,5 +310,13 @@
     "checked": "2026-12-24",
     "source": "https://support.google.com/mail/answer/8395?hl=ko&co=GENIE.Platform%3DDesktop",
     "execution": "정기 클라우드 게시 회차 (안 A 정책: AI 만화 + 공식 메뉴 경로·단축키 카드)"
+  },
+  {
+    "cycle": "2026-12-25",
+    "slug": "excel-paste-values-only",
+    "title": "엑셀 수식을 복사했는데 #REF!·값이 바뀔 때 값만 붙여넣기",
+    "checked": "2026-12-25",
+    "source": "https://support.microsoft.com/ko-kr/excel/paste-options",
+    "execution": "정기 클라우드 게시 회차 (안 A 정책: AI 만화 + 공식 메뉴 경로·단축키 카드)"
   }
 ]
