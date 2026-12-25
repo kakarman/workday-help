@@ -4754,5 +4754,172 @@
       "컴퓨터 웹 안내",
       "공식 문서 기준"
     ]
+  },
+  {
+    "slug": "excel-paste-values-only",
+    "category": "엑셀",
+    "title": "엑셀 수식을 복사했는데 #REF!·값이 바뀔 때 값만 붙여넣기",
+    "description": "Excel(Windows·웹·Mac)에서 수식이 들어 있는 셀을 복사할 때 #REF! 오류나 참조 변경 없이 계산 결과만 붙여넣는 방법, 선택하여 붙여넣기 단축키(Ctrl + Alt + V, Alt → E → S → V → Enter), 숫자 서식 유지와 복원 유의사항을 Microsoft 공식 도움말 기준으로 정리했어요.",
+    "environment": "Excel 데스크톱(Windows·Mac) · 웹 · Microsoft 공식 도움말 기준",
+    "source": "https://support.microsoft.com/ko-kr/excel/paste-options",
+    "checked": "2026-12-25",
+    "verification": "Microsoft 공식 도움말 8개 문서 대조 (붙여넣기 옵션 한국어·영문, Excel에서 수식을 결과로 바꾸기 한국어, Excel에서 수식 깨짐 현상을 방지하는 방법 한국어·영문, Excel의 바로 가기 키 한국어, Mac용 Excel에서 특정 셀 내용 복사 및 붙여넣기 한국어, 붙여넣기 옵션 단추 표시 또는 숨기기 한국어) · 실제 Excel에서 직접 실행·촬영 전 · 안 A 정책 적용(AI 만화 + 공식 메뉴 경로·단축키 카드, 실제 화면 선택 미첨부)",
+    "problem": {
+      "title": "수식이 든 셀을 붙여넣었더니 숫자가 깨지거나 #REF!가 뜨나요?",
+      "text": "Excel에서 기본 Ctrl + V로 붙여넣으면 값뿐 아니라 수식·서식·유효성 검사·메모까지 함께 복사돼요. 다른 시트로 옮기거나 원본 셀을 지울 때는 계산 결과인 값만 붙여넣어야 참조 오류가 생기지 않아요.",
+      "image": "assets/excel-paste-values-only/problem-comic.png",
+      "alt": "수식을 복사해 붙여넣자 빨간 경고 삼각형과 깨진 연결 아이콘이 떠서 당황하던 안경 쓴 신입 직장인이, 123 표시와 초록 체크가 있는 클립보드로 깔끔한 파란 결과 셀만 붙여넣으며 안도하는 두 칸 설명용 만화.",
+      "caption": "상황을 이해하기 위한 AI 제작 만화예요. 가상 인물과 가상 화면이며 실제 Microsoft Excel 화면이 아니에요."
+    },
+    "path_card": {
+      "title": "Excel에서 수식 대신 값만 붙여넣기",
+      "environment": "Excel (Windows · 웹 · Mac 공통 개념)",
+      "steps": [
+        "복사할 수식 셀 선택",
+        "홈 → 복사 (Ctrl + C)",
+        "붙여넣을 첫 셀 선택",
+        "홈 → 붙여넣기 → 값"
+      ],
+      "shortcuts": [
+        {
+          "label": "Windows · 선택하여 붙여넣기 창 열기",
+          "keys": "Ctrl + Alt + V"
+        },
+        {
+          "label": "Windows · 값만 붙여넣기 (순서대로 누르기)",
+          "keys": "Alt → E → S → V → Enter"
+        },
+        {
+          "label": "Mac · 값만 붙여넣기 (순서대로 누르기)",
+          "keys": "Option + ⌘ + V → V → Enter"
+        },
+        {
+          "label": "직전 붙여넣기 되돌리기 (Windows)",
+          "keys": "Ctrl + Z"
+        }
+      ],
+      "note": "화살표(→)로 이어진 단축키는 동시에 누르지 말고 차례로 눌러 주세요. 공식 도움말의 미국식 자판 기준 안내이며, 웹용 Excel에서는 홈 → 클립보드 아이콘 → 붙여넣기 → 값 붙여넣기를 선택합니다.",
+      "source": "https://support.microsoft.com/ko-kr/excel/paste-options",
+      "source_label": "Microsoft 공식 도움말(한국어) — 붙여넣기 옵션"
+    },
+    "sections": [
+      {
+        "title": "수식을 그대로 붙여넣을 때 왜 오류가 생기나요?",
+        "items": [
+          "기본 붙여넣기(Ctrl + V)는 셀에 보이는 숫자뿐 아니라 수식·서식·데이터 유효성 검사·메모까지 모두 함께 복사해요.",
+          "상대 참조 수식을 다른 위치에 복사해 붙여넣으면 Excel이 새 위치에 맞춰 셀 주소를 자동으로 바꾸므로 엉뚱한 값이 나올 수 있어요.",
+          "수식이 참조하던 원본 셀을 삭제하거나 다른 시트로 옮기면 참조 대상을 찾지 못해 #REF! 오류가 나타나요.",
+          "수식을 복사하지 않고 잘라내(Ctrl + X) 붙여넣는 경우에는 셀 참조가 자동으로 바뀌지 않아요."
+        ]
+      },
+      {
+        "title": "리본 메뉴에서 계산 결과(값)만 붙여넣으세요",
+        "items": [
+          "수식의 계산 결과가 들어 있는 셀이나 범위를 먼저 선택하세요.",
+          "홈 탭의 클립보드 그룹에서 복사를 클릭하거나 Windows 기준 Ctrl + C(Mac: ⌘ + C)를 누르세요.",
+          "붙여넣을 대상 영역의 왼쪽 위 첫 셀을 선택하세요. 다른 시트나 다른 통합 문서로 옮길 때는 해당 시트 탭이나 문서로 먼저 전환하세요.",
+          "홈 탭의 클립보드 아이콘(붙여넣기) 메뉴를 열고 값(웹용 Excel: 값 붙여넣기, 영문: Values / Paste Values)을 선택하세요."
+        ]
+      },
+      {
+        "title": "상황에 맞는 붙여넣기 옵션을 골라 쓰세요",
+        "items": [
+          "서식과 메모를 빼고 계산 결과 숫자만 깔끔하게 넣으려면 값을 선택하세요.",
+          "천 단위 쉼표·통화·백분율·날짜 같은 숫자 표시까지 유지하려면 선택하여 붙여넣기(Ctrl + Alt + V)에서 값 및 숫자 서식을 고르세요.",
+          "원본 셀의 배경색·글꼴 크기·색상까지 그대로 유지해야 한다면 붙여넣기 메뉴에서 원본 서식 & 값을 선택하세요.",
+          "결과 대신 수식 자체만 서식 없이 옮기려면 수식을, 값은 두고 꾸밈만 옮기려면 서식을 선택하세요.",
+          "웹용 Excel 공식 도움말 기준 붙여넣기 메뉴에서는 붙여넣기, 수식 붙여넣기, 값 붙여넣기, 서식 붙여넣기, 행/열 바꿈 붙여넣기를 지원해요."
+        ],
+        "path_card": {
+          "title": "선택하여 붙여넣기 · 한 셀만 값으로 고정하기",
+          "environment": "Excel 데스크톱 (Windows)",
+          "steps": [
+            "대상 셀 선택",
+            "홈 → 붙여넣기 → 선택하여 붙여넣기",
+            "값 또는 값 및 숫자 서식 선택",
+            "확인"
+          ],
+          "shortcuts": [
+            {
+              "label": "Windows · 선택하여 붙여넣기 창 열기(대체)",
+              "keys": "Alt + E + S"
+            },
+            {
+              "label": "Windows · 한 셀 수식을 값으로 바로 고정",
+              "keys": "F2 → F9 → Enter"
+            }
+          ],
+          "note": "F2 → F9 → Enter는 편집 중인 셀의 수식을 영구적으로 계산값으로 바꿉니다. 넓은 범위를 바꾸기 전에는 통합 문서를 복사해 백업을 만들어 두세요.",
+          "source": "https://support.microsoft.com/ko-kr/excel/replace-a-formula-with-its-result-in-excel",
+          "source_label": "Microsoft 공식 도움말(한국어) — Excel에서 수식을 결과로 바꾸기"
+        }
+      },
+      {
+        "title": "원본 수식을 값으로 덮어쓸 때는 이렇게 주의하세요",
+        "items": [
+          "수식을 계산된 값으로 바꾸면 Excel에서 기존 수식이 영구적으로 제거되므로, 다른 수식이 참조하는 범위라면 작업 전에 통합 문서 복사본을 먼저 저장하세요.",
+          "한 셀만 바로 값으로 고정하고 싶다면 셀을 선택해 F2로 편집 모드를 연 뒤 F9 → Enter를 순서대로 누르세요.",
+          "수식의 일부만 고정하고 싶다면 수식 입력줄에서 바꿀 부분(함수 이름·여는 괄호·인수·닫는 괄호 전체)을 선택한 뒤 F9 → Enter를 누르세요.",
+          "통화 서식으로 화면에 1932.32처럼 반올림되어 보여도 실제 계산값인 1932.322가 수식 입력줄에 남을 수 있으므로, 보고용 기준 숫자가 맞는지 확인하세요.",
+          "실수로 수식을 값으로 덮어썼다면 다른 작업을 하기 전에 즉시 실행 취소(Ctrl + Z)를 눌러 복원하세요."
+        ]
+      },
+      {
+        "title": "옵션이 회색이거나 단추가 안 뜰 때 확인하세요",
+        "items": [
+          "선택하여 붙여넣기 창에서 일부 항목이 회색으로 비활성화돼 있다면, 복사한 데이터 형식과 선택한 옵션의 조합 때문에 지원되지 않는 항목일 수 있어요.",
+          "붙여넣기 직후 옆에 뜨는 붙여넣기 옵션 작은 단추가 보이지 않는다면, Windows에서는 파일 → 옵션 → 고급 → 잘라내기, 복사 및 붙여넣기에서 내용을 붙여넣을 때 붙여넣기 옵션 표시 버튼 체크를 확인하세요.",
+          "Mac용 Excel에서는 Excel → 기본 설정 → 편집 → 잘라내기 및 붙여넣기 옵션에서 붙여넣기 옵션 단추 표시 체크 여부를 점검하세요.",
+          "Esc 키를 누르거나 셀에 바로 입력을 시작하면 붙여넣기 옵션 단추가 일시적으로 숨겨지므로, 다시 붙여넣으면 나타나요.",
+          "Mac용 Excel 16.33 이상에서 값 붙여넣기를 자주 쓴다면 빠른 실행 도구 모음(QAT)에 값 붙여넣기를 추가하거나 아직 쓰지 않는 사용자 지정 단축키를 지정할 수 있어요."
+        ]
+      }
+    ],
+    "checks": [
+      "붙여넣은 셀을 클릭했을 때 위쪽 수식 입력줄에 =SUM(...) 같은 수식 대신 숫자나 문자 결과만 보이는지 확인하세요.",
+      "원본 시트의 참조 셀을 지우거나 덮어쓰기 전에, 다른 셀이나 수식이 그 범위를 참조하고 있지 않은지 먼저 살펴보세요.",
+      "통화·백분율·날짜처럼 숫자 모양이 중요한 표라면 값만 붙인 뒤 서식이 풀리지 않았는지(또는 값 및 숫자 서식을 썼는지) 점검하세요.",
+      "실수로 수식을 값으로 바꿨다면 즉시 Ctrl + Z로 되돌려 수식 입력줄의 수식이 복원됐는지 확인하세요."
+    ],
+    "additional_sources": [
+      {
+        "url": "https://support.microsoft.com/en-us/excel/paste-options",
+        "label": "Paste options(영문) — Microsoft Support"
+      },
+      {
+        "url": "https://support.microsoft.com/ko-kr/excel/replace-a-formula-with-its-result-in-excel",
+        "label": "Excel에서 수식을 결과로 바꾸기(한국어) — Microsoft Support"
+      },
+      {
+        "url": "https://support.microsoft.com/ko-kr/excel/how-to-avoid-broken-formulas-in-excel",
+        "label": "Excel에서 수식 깨짐 현상을 방지하는 방법(한국어) — Microsoft Support"
+      },
+      {
+        "url": "https://support.microsoft.com/en-us/excel/how-to-avoid-broken-formulas-in-excel",
+        "label": "How to avoid broken formulas in Excel(영문) — Microsoft Support"
+      },
+      {
+        "url": "https://support.microsoft.com/ko-kr/accessibility/excel/keyboard-shortcuts-in-excel",
+        "label": "Excel의 바로 가기 키(한국어) — Microsoft Support"
+      },
+      {
+        "url": "https://support.microsoft.com/ko-kr/excel/copy-and-paste-specific-cell-content-in-excel-for-mac",
+        "label": "Mac용 Excel에서 특정 셀 내용 복사 및 붙여넣기(한국어) — Microsoft Support"
+      },
+      {
+        "url": "https://support.microsoft.com/ko-kr/excel/hide-or-display-the-paste-options-button",
+        "label": "붙여넣기 옵션 단추 표시 또는 숨기기(한국어) — Microsoft Support"
+      }
+    ],
+    "lead": "합계나 비율이 계산된 표를 다른 시트로 옮기거나 원본 열을 지우려다가 Ctrl + V로 붙여넣었더니, 숫자가 #REF! 오류나 엉뚱한 값으로 바뀌어 당황한 적이 있으신가요? 수식 대신 계산된 결과 값만 골라 붙여넣으면 참조가 깨지지 않고 필요한 숫자만 안전하게 옮길 수 있어요.",
+    "summary": "복사(Ctrl + C)한 뒤 붙여넣을 첫 셀에서 홈 → 클립보드 아이콘(붙여넣기) → 값을 선택하세요. Windows에서는 Alt → E → S → V → Enter를 차례로 누르거나 Ctrl + Alt + V로 선택하여 붙여넣기 창을 열 수 있고, Mac에서는 Option + ⌘ + V → V → Enter를 순서대로 누르면 돼요.",
+    "share_image": "assets/excel-paste-values-only/problem-comic.png",
+    "published_at": "2026-12-25T11:10:40+09:00",
+    "modified_at": "2026-12-25T11:10:40+09:00",
+    "environment_badges": [
+      "Excel 데스크톱·웹",
+      "Mac용 Excel 차이 포함",
+      "공식 문서 기준"
+    ]
   }
 ]

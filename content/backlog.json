@@ -240,5 +240,11 @@
     "status": "게시",
     "priority": 41,
     "slug": "gmail-create-signature"
+  },
+  {
+    "title": "Excel 수식 복사 시 오류 없이 값만 붙여넣기",
+    "status": "게시",
+    "priority": 42,
+    "slug": "excel-paste-values-only"
   }
 ]
