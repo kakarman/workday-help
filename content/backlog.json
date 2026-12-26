@@ -42,8 +42,9 @@
   },
   {
     "title": "Chrome 사이트별 확대 비율 초기화",
-    "status": "출처 조사 전 후보",
-    "priority": 8
+    "status": "게시",
+    "priority": 8,
+    "slug": "chrome-reset-site-zoom"
   },
   {
     "title": "Chrome PDF를 다운로드로 저장",

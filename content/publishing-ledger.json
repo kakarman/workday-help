@@ -318,5 +318,13 @@
     "checked": "2026-12-25",
     "source": "https://support.microsoft.com/ko-kr/excel/paste-options",
     "execution": "정기 클라우드 게시 회차 (안 A 정책: AI 만화 + 공식 메뉴 경로·단축키 카드)"
+  },
+  {
+    "cycle": "2026-12-26",
+    "slug": "chrome-reset-site-zoom",
+    "title": "Chrome에서 특정 사이트만 커지거나 작아졌을 때 확대 비율 초기화하기",
+    "checked": "2026-12-26",
+    "source": "https://support.google.com/chrome/answer/96810?hl=ko&co=GENIE.Platform%3DDesktop",
+    "execution": "정기 클라우드 게시 회차 (안 A 정책: AI 만화 + 공식 메뉴 경로·단축키 카드)"
   }
 ]
