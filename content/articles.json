@@ -4921,5 +4921,147 @@
       "Mac용 Excel 차이 포함",
       "공식 문서 기준"
     ]
+  },
+  {
+    "slug": "chrome-reset-site-zoom",
+    "category": "브라우저",
+    "title": "Chrome에서 특정 사이트만 커지거나 작아졌을 때 확대 비율 초기화하기",
+    "description": "Google Chrome에서 특정 웹사이트 화면만 너무 크거나 작게 보일 때 Ctrl + 0(Mac: ⌘ + 0)으로 기본 크기로 되돌리고, 저장된 사이트별 확대/축소 수준을 설정에서 삭제하며, 전체 페이지 기본 배율과 글꼴 크기를 구분해 점검하는 방법을 공식 고객센터 기준으로 정리했어요.",
+    "environment": "Google Chrome (Windows · Mac · Linux · ChromeOS 데스크톱) · 공식 도움말 기준",
+    "source": "https://support.google.com/chrome/answer/96810?hl=ko&co=GENIE.Platform%3DDesktop",
+    "checked": "2026-12-26",
+    "verification": "Google Chrome 공식 고객센터 문서 5개 대조 (텍스트, 이미지 및 동영상 크기 변경하기 한국어·영문, Chrome 단축키 영문·한국어, 사이트 설정 권한 변경하기 한국어) · 실제 데스크톱 Chrome에서 직접 실행·촬영 전 · 안 A 정책 적용(AI 만화 + 공식 메뉴 경로·단축키 카드, 실제 화면 선택 미첨부)",
+    "problem": {
+      "title": "다른 사이트는 멀쩡한데 이 업무 사이트만 화면이 너무 크거나 작나요?",
+      "text": "Chrome은 사이트별 확대/축소 수준을 따로 저장하기 때문에, 한 번 비율이 바뀐 사이트는 창을 닫았다 다시 열어도 그대로 크게 또는 작게 보여요. 지금 열린 탭을 기본 크기로 빠르게 되돌리는 방법과, 설정에서 사이트별 기록을 한곳에 모아 삭제하는 순서를 알아볼게요.",
+      "image": "assets/chrome-reset-site-zoom/problem-comic.png",
+      "alt": "웹페이지 화면이 200%로 크게 확대돼 당황하던 안경 쓴 신입 직장인이, 초기화 표시와 초록 체크가 있는 100% 기본 화면으로 돌아간 모니터를 보고 안도하는 두 칸 설명용 만화.",
+      "caption": "상황을 이해하기 위한 AI 제작 만화예요. 가상 인물과 가상 화면이며 실제 Google Chrome 화면이 아니에요."
+    },
+    "path_card": {
+      "title": "현재 탭 화면 크기를 기본 크기로 되돌리기 · 확대/축소 단축키",
+      "environment": "Google Chrome (Windows · Linux · Mac · ChromeOS 데스크톱)",
+      "steps": [
+        "크기가 바뀐 사이트 탭 열기",
+        "오른쪽 상단 더보기(⋮)",
+        "확대/축소",
+        "확대(+) 또는 축소(-)로 비율 조절"
+      ],
+      "shortcuts": [
+        {
+          "label": "Windows · Linux · 기본 크기로 되돌리기",
+          "keys": "Ctrl + 0"
+        },
+        {
+          "label": "Mac · 기본 크기로 되돌리기",
+          "keys": "⌘ + 0"
+        },
+        {
+          "label": "Windows · Linux · ChromeOS · 확대 / 축소",
+          "keys": "Ctrl + + / Ctrl + -"
+        },
+        {
+          "label": "Mac · 확대 / 축소",
+          "keys": "⌘ + + / ⌘ + -"
+        },
+        {
+          "label": "Windows · Linux · 전체 화면 켜기 / 끄기",
+          "keys": "F11"
+        }
+      ],
+      "note": "숫자 0을 눌러야 기본 크기로 돌아가요. 전체 화면 해제 단축키는 Mac 기준 ⌘ + Ctrl + f, ChromeOS 기준 전체 화면 키(F4)예요. Ctrl + 0·⌘ + 0은 Google Chrome 영문 공식 단축키 도움말 기준이에요.",
+      "source": "https://support.google.com/chrome/answer/157179?hl=en&co=GENIE.Platform%3DDesktop",
+      "source_label": "Google Chrome 공식 고객센터(영문) — Chrome 단축키"
+    },
+    "sections": [
+      {
+        "title": "열려 있는 사이트부터 기본 크기로 되돌려 보세요",
+        "items": [
+          "비율이 이상하게 보이는 웹사이트 탭을 열어 둔 상태에서 Windows·Linux는 Ctrl + 0, Mac은 ⌘ + 0을 눌러 기본 크기로 되돌리세요.",
+          "키보드 대신 마우스로 조절하려면 오른쪽 상단 더보기(⋮)를 클릭하고 확대/축소 옆의 확대 또는 축소 버튼으로 크기를 맞추세요.",
+          "단축키로 조금씩 키우거나 줄일 때는 Windows·Linux·ChromeOS에서 Ctrl과 + 또는 -를, Mac에서 ⌘와 + 또는 -를 누르세요.",
+          "상단 탭과 주소 표시줄까지 사라져 화면이 커진 것처럼 보인다면 전체 화면 모드일 수 있어요. Windows·Linux는 F11을 누르거나 Esc 키를 길게 눌러 해제하세요(Mac: ⌘ + Ctrl + f, ChromeOS: 전체 화면 키 F4)."
+        ]
+      },
+      {
+        "title": "저장된 사이트별 확대/축소 수준을 한곳에서 삭제하세요",
+        "items": [
+          "Chrome 오른쪽 상단의 더보기(⋮)를 클릭한 뒤 설정을 여세요.",
+          "왼쪽 메뉴에서 개인 정보 및 보안(Chrome 버전에 따라 개인 정보 보호 및 보안으로 표시)을 선택하세요.",
+          "사이트 설정을 클릭하고 아래쪽의 추가 콘텐츠 설정을 펼치세요.",
+          "확대/축소 수준을 눌러 비율이 바뀐 사이트 목록을 확인하세요.",
+          "원래 크기로 되돌릴 사이트 오른쪽의 X 버튼을 클릭해 저장된 크기 조절 설정을 삭제하세요."
+        ],
+        "path_card": {
+          "title": "사이트별 확대/축소 수준 목록에서 초기화하기",
+          "environment": "Google Chrome 데스크톱 설정",
+          "steps": [
+            "더보기(⋮)",
+            "설정",
+            "개인 정보 및 보안(개인 정보 보호 및 보안)",
+            "사이트 설정",
+            "추가 콘텐츠 설정",
+            "확대/축소 수준",
+            "사이트 옆 X 클릭"
+          ],
+          "note": "X를 눌러 삭제하면 해당 사이트의 개별 크기 설정만 제거돼요. 다른 업무 사이트에 맞춰 둔 확대 비율에는 영향을 주지 않아요.",
+          "source": "https://support.google.com/chrome/answer/96810?hl=ko&co=GENIE.Platform%3DDesktop",
+          "source_label": "Google Chrome 공식 고객센터(한국어) — 텍스트, 이미지 및 동영상 크기 변경하기(확대/축소)"
+        }
+      },
+      {
+        "title": "모든 사이트가 다 크거나 작다면 기본 배율과 글꼴을 확인하세요",
+        "items": [
+          "특정 사이트가 아니라 방문하는 모든 웹페이지가 크거나 작다면 더보기(⋮) → 설정 → 모양으로 이동하세요.",
+          "페이지 확대/축소 옆의 아래쪽 화살표를 클릭해 기본 확대 옵션을 확인하고 원하는 비율로 바꾸세요.",
+          "이미지와 레이아웃은 그대로 두고 글자 크기만 조절하려면 글꼴 크기 옆의 아래쪽 화살표에서 크기를 고르세요.",
+          "추가 글꼴 설정이 필요하면 글꼴 맞춤설정을 클릭해 세부 옵션을 점검하세요.",
+          "일부 웹사이트는 브라우저에서 글꼴 크기만 바꾸는 기능을 지원하지 않으므로, 글자 크기가 변하지 않을 때는 페이지 확대/축소 옵션을 사용하세요."
+        ]
+      },
+      {
+        "title": "초기화해도 화면이 어색할 때 추가로 점검해 보세요",
+        "items": [
+          "단축키가 바로 먹히지 않으면 웹페이지 안의 빈 영역을 한 번 클릭한 뒤 Ctrl + 0(Mac: ⌘ + 0)을 다시 누르거나, 더보기(⋮) → 확대/축소 메뉴로 조절하세요.",
+          "확대/축소 수준 목록에 같은 사이트의 다른 하위 주소가 따로 저장돼 있는지 살펴보고 필요 없는 항목의 X를 눌러 정리하세요.",
+          "웹 주소 왼쪽의 사이트 정보 보기 아이콘 → 사이트 설정을 열면 해당 사이트에 저장된 권한 설정을 빠르게 점검할 수 있어요.",
+          "Chrome을 닫았다 다시 열어도 여전히 모든 프로그램 화면이 함께 크거나 작다면 브라우저가 아닌 PC 디스플레이 배율 문제일 수 있으므로, 회사 기기는 IT 담당자와 함께 확인하세요."
+        ]
+      }
+    ],
+    "checks": [
+      "문제가 있던 업무 사이트가 기본 크기로 돌아와 버튼과 메뉴가 화면 밖으로 잘리지 않는지 확인하세요.",
+      "다른 탭의 업무 사이트들은 기존에 보던 크기가 그대로 유지되는지 살펴보세요.",
+      "더보기(⋮) → 설정 → 개인 정보 및 보안(또는 개인 정보 보호 및 보안) → 사이트 설정 → 추가 콘텐츠 설정 → 확대/축소 수준 목록에 초기화하려는 사이트가 남아 있지 않은지 확인하세요.",
+      "모든 사이트 크기가 어색했다면 설정 → 모양의 페이지 확대/축소 기본값이 원하는 비율로 맞춰졌는지 점검하세요."
+    ],
+    "additional_sources": [
+      {
+        "url": "https://support.google.com/chrome/answer/96810?hl=en&co=GENIE.Platform%3DDesktop",
+        "label": "Change text, image & video sizes (zoom)(영문) — Google Chrome Help"
+      },
+      {
+        "url": "https://support.google.com/chrome/answer/157179?hl=en&co=GENIE.Platform%3DDesktop",
+        "label": "Chrome keyboard shortcuts(영문) — Google Chrome Help"
+      },
+      {
+        "url": "https://support.google.com/chrome/answer/157179?hl=ko&co=GENIE.Platform%3DDesktop",
+        "label": "Chrome 단축키(한국어) — Google Chrome 고객센터"
+      },
+      {
+        "url": "https://support.google.com/chrome/answer/114662?hl=ko&co=GENIE.Platform%3DDesktop",
+        "label": "사이트 설정 권한 변경하기(한국어) — Google Chrome 고객센터"
+      }
+    ],
+    "lead": "평소 잘 쓰던 사내 시스템이나 웹페이지 하나만 갑자기 글자가 거대해지거나 깨알처럼 작아져 당황한 적이 있으신가요? Chrome은 사이트별 확대/축소 비율을 따로 기억하기 때문에, 한 번 바뀐 탭은 다시 열어도 그대로 남아 있어요.",
+    "summary": "문제 사이트 탭에서 Ctrl + 0(Mac: ⌘ + 0)을 누르면 기본 크기로 바로 돌아와요. 저장된 사이트별 기록을 한곳에서 지우려면 더보기(⋮) → 설정 → 개인 정보 및 보안(개인 정보 보호 및 보안) → 사이트 설정 → 추가 콘텐츠 설정 → 확대/축소 수준에서 해당 사이트 옆 X를 클릭하세요.",
+    "share_image": "assets/chrome-reset-site-zoom/problem-comic.png",
+    "published_at": "2026-12-26T11:02:28+09:00",
+    "modified_at": "2026-12-26T11:02:28+09:00",
+    "environment_badges": [
+      "Google Chrome",
+      "데스크톱 설정 안내",
+      "공식 문서 기준"
+    ]
   }
 ]
