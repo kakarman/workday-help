@@ -247,5 +247,11 @@
     "status": "게시",
     "priority": 42,
     "slug": "excel-paste-values-only"
+  },
+  {
+    "title": "외부 모니터·프로젝터 연결 시 Windows 화면 복제·확장 전환하기",
+    "status": "게시",
+    "priority": 43,
+    "slug": "windows-dual-monitor-display-mode"
   }
 ]
