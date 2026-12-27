@@ -5063,5 +5063,138 @@
       "데스크톱 설정 안내",
       "공식 문서 기준"
     ]
+  },
+  {
+    "slug": "windows-dual-monitor-display-mode",
+    "category": "기본 PC",
+    "title": "외부 모니터·프로젝터를 연결했을 때 Windows 화면 복제·확장 바꾸기",
+    "description": "Windows 11·10 노트북에 외부 모니터나 회의실 프로젝터를 연결했을 때 Win + P로 PC 화면만·복제·확장·두 번째 화면만을 전환하고, 디스플레이 식별·검색·배열 맞추기와 무선 연결(Win + K), 화면 미출력 점검 방법까지 Microsoft 공식 지원 기준으로 정리했어요.",
+    "environment": "Windows 11 · Windows 10 (외부 모니터·프로젝터 연결) · 공식 도움말 기준",
+    "source": "https://support.microsoft.com/ko-kr/windows/hardware/display-graphics/how-to-use-multiple-monitors-in-windows",
+    "source_label": "Microsoft 공식 지원(한국어) — Windows에서 여러 모니터를 사용하는 방법",
+    "checked": "2026-12-27",
+    "verification": "Microsoft 공식 지원 문서 4개 대조 (Windows에서 여러 모니터를 사용하는 방법 한국어·영문, Windows에서 외부 모니터 연결 문제 해결 한국어, Windows에서 무선 디스플레이 또는 도크에 대한 연결 문제 해결 한국어) · 실제 Windows PC에서 직접 실행·촬영 전 · 안 A 정책 적용(AI 만화 + 공식 메뉴 경로·단축키 카드, 실제 화면 선택 미첨부)",
+    "problem": {
+      "title": "외부 모니터를 꽂았는데 화면이 안 뜨거나 똑같이 복제만 되나요?",
+      "text": "회의실 프로젝터나 듀얼 모니터를 연결해도 내 PC의 화면 표시 모드에 따라 검은 화면이 나오거나, 원하지 않게 같은 화면만 복제될 수 있어요. 단축키 하나로 모드를 전환하는 방법과 마우스 이동 방향을 실제 책상 배치에 맞추는 순서를 알아볼게요.",
+      "image": "assets/windows-dual-monitor-display-mode/problem-comic.png",
+      "alt": "외부 모니터가 어둡게 꺼지고 물음표·경고 표시가 떠서 당황하던 안경 쓴 신입 직장인이, 노트북과 모니터 사이에 창이 자연스럽게 이어지고 Win + P 키캡 아이콘과 초록 체크가 보이는 화면을 보고 안도하는 두 칸 설명용 만화.",
+      "caption": "상황을 이해하기 위한 AI 제작 만화예요. 가상 인물과 가상 화면이며 실제 Windows 화면이 아니에요."
+    },
+    "path_card": {
+      "title": "화면 표시 모드 전환 · 무선 연결 단축키",
+      "environment": "Windows 11 · Windows 10 (공식 도움말 기준)",
+      "steps": [
+        "외부 모니터·프로젝터 케이블 연결",
+        "Win + P 누르기",
+        "원하는 화면 모드 선택"
+      ],
+      "shortcuts": [
+        {
+          "label": "화면 표시 모드 선택 (PC 화면만 · 복제 · 확장 · 두 번째 화면만)",
+          "keys": "Win + P"
+        },
+        {
+          "label": "Windows 11 · 무선 디스플레이(Cast) 열기",
+          "keys": "Win + K"
+        },
+        {
+          "label": "외부 화면 오류 시 그래픽 드라이버 다시 설정",
+          "keys": "Win + Ctrl + Shift + B"
+        }
+      ],
+      "note": "Win은 Windows 로고 키를 뜻해요. Win + K는 Windows 11 공식 안내 기준이며, Windows 10에서는 설정 → 시스템 → 디스플레이 → 무선 디스플레이에 연결을 사용해요. Microsoft 안내 기준 Windows 10 지원은 2025년 10월 14일에 종료됐어요.",
+      "source": "https://support.microsoft.com/ko-kr/windows/hardware/display-graphics/how-to-use-multiple-monitors-in-windows",
+      "source_label": "Microsoft 공식 지원(한국어) — Windows에서 여러 모니터를 사용하는 방법"
+    },
+    "sections": [
+      {
+        "title": "Win + P로 원하는 화면 표시 모드를 바로 고르세요",
+        "items": [
+          "외부 모니터나 프로젝터의 케이블이 PC 또는 도킹 스테이션에 단단히 연결돼 있는지 먼저 확인하세요.",
+          "키보드에서 Windows 로고 키 + P를 눌러 디스플레이 옵션 패널을 여세요.",
+          "연결된 화면 중 하나의 디스플레이 내용만 보려면 PC 화면만을 선택하세요.",
+          "발표할 때처럼 내 노트북과 외부 화면에 똑같은 내용을 동시에 보이려면 복제를 선택하세요.",
+          "두 화면을 넓게 이어 쓰고 창을 모니터 사이로 옮기며 작업하려면 확장을 선택하세요.",
+          "노트북 화면은 끄고 연결한 외부 모니터나 프로젝터에만 띄우려면 두 번째 화면만을 선택하세요."
+        ]
+      },
+      {
+        "title": "마우스가 어긋나거나 모니터가 안 잡히면 번호 확인과 배열을 맞추세요",
+        "items": [
+          "시작 → 설정 → 시스템 → 디스플레이를 열어 연결된 모니터 목록을 확인하세요.",
+          "어느 화면이 몇 번인지 확인하려면 Windows 11에서는 디스플레이 → 식별을, Windows 10에서는 디스플레이 → 재정렬 → 식별을 선택하세요.",
+          "케이블을 꽂았는데도 설정에 새 모니터가 보이지 않으면 시작 → 설정 → 시스템 → 디스플레이 → 여러 디스플레이 → 검색을 선택하세요.",
+          "디스플레이 설정 상단의 화면 상자를 끌어 실제 책상에 놓인 모니터 위치와 같게 배치한 뒤 적용을 선택하세요.",
+          "마우스 포인터를 두 화면 사이로 직접 움직여 의도한 방향대로 부드럽게 넘어가는지 확인하세요."
+        ],
+        "path_card": {
+          "title": "외부 모니터 검색·배열 설정 경로",
+          "environment": "Windows 11 · Windows 10 디스플레이 설정",
+          "steps": [
+            "시작",
+            "설정",
+            "시스템",
+            "디스플레이",
+            "여러 디스플레이",
+            "검색"
+          ],
+          "note": "모니터 번호를 확인하는 메뉴 위치는 Windows 11(디스플레이 → 식별)과 Windows 10(디스플레이 → 재정렬 → 식별)이 조금 달라요.",
+          "source": "https://support.microsoft.com/ko-kr/windows/hardware/display-graphics/how-to-use-multiple-monitors-in-windows",
+          "source_label": "Microsoft 공식 지원(한국어) — Windows에서 여러 모니터를 사용하는 방법"
+        }
+      },
+      {
+        "title": "케이블을 다시 꽂을 때 창 위치 옵션과 무선 연결도 점검하세요",
+        "items": [
+          "Windows 11에서 모니터를 분리했다 다시 연결할 때 창 배치 동작을 조절하려면 시작 → 설정 → 시스템 → 디스플레이 → 여러 디스플레이 섹션을 펼치세요.",
+          "필요에 따라 모니터 연결을 기준으로 창 위치 기억 또는 모니터 연결이 끊어지면 창을 최소화합니다. 확인란을 켜거나 끄세요.",
+          "무선 디스플레이 어댑터를 TV·프로젝터 HDMI 포트에 꽂았다면 Windows 11에서 Windows 로고 키 + K를 눌러 Cast를 열고 어댑터를 선택하세요.",
+          "Windows 10에서 무선 디스플레이에 연결하려면 시작 → 설정 → 시스템 → 디스플레이 → 무선 디스플레이에 연결을 선택하세요.",
+          "연결한 무선 디스플레이가 설정 목록에 보이지 않으면 Windows 11 기준 시작 → 설정 → 시스템 → 디스플레이 → 여러 디스플레이 → 연결을 선택해 다시 찾으세요."
+        ]
+      },
+      {
+        "title": "그래도 화면이 안 나오거나 복제만 될 때 추가로 확인하세요",
+        "items": [
+          "외부 모니터가 예상대로 표시되지 않으면 Windows 로고 키 + P를 눌러 확장 등 원하는 옵션이 실제로 선택돼 있는지 다시 확인하세요.",
+          "충돌을 줄이기 위해 도크·동글·어댑터 등 주변 액세서리를 잠시 분리하고 케이블이 단단히 꽂혀 있는지 점검하세요.",
+          "가능하면 다른 케이블로 바꾸거나 다른 PC에 연결해 케이블·모니터 문제인지 PC 문제인지 구분해 보세요.",
+          "기존에 잘 쓰던 화면이 갑자기 멈추면 Windows 로고 키 + Ctrl + Shift + B를 눌러 그래픽 드라이버를 다시 설정하고, 효과가 없으면 PC를 다시 시작하세요.",
+          "디스플레이 분할기(스플리터)로 여러 외부 모니터를 연결하면 독립 화면으로 확장되지 않고 동일한 신호가 복제만 돼요. 확장하려면 도킹 스테이션이나 추가 영상 출력을 지원하는 USB-C 어댑터를 사용하세요.",
+          "회사 공용 회의실 장비나 드라이버 롤백·재설치가 필요한 경우에는 임의로 장치를 제거하지 말고 회사 IT 담당자와 함께 점검하세요."
+        ]
+      }
+    ],
+    "checks": [
+      "Win + P에서 고른 모드(PC 화면만 · 복제 · 확장 · 두 번째 화면만)대로 노트북과 외부 화면이 출력되는지 확인하세요.",
+      "확장 모드를 골랐다면 마우스 포인터가 실제 책상에 놓인 모니터 방향대로 자연스럽게 이동하는지 살펴보세요.",
+      "시작 → 설정 → 시스템 → 디스플레이에서 연결된 외부 모니터 번호가 정상으로 표시되고 목록에서 인식되는지 확인하세요.",
+      "무선 연결을 썼다면 Wi-Fi가 켜져 있고 PC와 디스플레이가 Miracast를 지원하는지 함께 점검하세요."
+    ],
+    "additional_sources": [
+      {
+        "url": "https://support.microsoft.com/en-us/windows/hardware/display-graphics/how-to-use-multiple-monitors-in-windows",
+        "label": "How to use multiple monitors in Windows(영문) — Microsoft Support"
+      },
+      {
+        "url": "https://support.microsoft.com/ko-kr/windows/hardware/display-graphics/troubleshoot-external-monitor-connections-in-windows",
+        "label": "Windows에서 외부 모니터 연결 문제 해결(한국어) — Microsoft Support"
+      },
+      {
+        "url": "https://support.microsoft.com/ko-kr/windows/hardware/display-graphics/fix-connections-to-wireless-displays-or-docks-in-windows",
+        "label": "Windows에서 무선 디스플레이 또는 도크에 대한 연결 문제 해결(한국어) — Microsoft Support"
+      }
+    ],
+    "lead": "회의실 프로젝터나 듀얼 모니터에 케이블을 꽂았는데 화면이 그대로 까맣거나, 원하지 않게 똑같은 화면만 떠서 발표 직전에 당황한 적이 있으신가요? Windows에서는 단축키 하나와 디스플레이 설정 몇 단계로 원하는 화면 모드를 바로 바꿀 수 있어요.",
+    "summary": "키보드에서 Win + P를 눌러 PC 화면만·복제·확장·두 번째 화면만 중 원하는 모드를 고르세요. 모니터가 안 잡히거나 마우스 이동 방향이 어긋나면 시작 → 설정 → 시스템 → 디스플레이에서 식별·검색을 누르고 화면 상자를 실제 위치와 같게 옮긴 뒤 적용하세요.",
+    "share_image": "assets/windows-dual-monitor-display-mode/problem-comic.png",
+    "published_at": "2026-12-27T11:04:23+09:00",
+    "modified_at": "2026-12-27T11:04:23+09:00",
+    "environment_badges": [
+      "Windows 11 · Windows 10",
+      "외부 모니터 · 프로젝터",
+      "공식 문서 기준"
+    ]
   }
 ]
