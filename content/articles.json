@@ -5196,5 +5196,118 @@
       "외부 모니터 · 프로젝터",
       "공식 문서 기준"
     ]
+  },
+  {
+    "slug": "onedrive-files-on-demand",
+    "category": "파일·폴더",
+    "title": "OneDrive 구름 아이콘 파일을 오프라인에서 열거나 PC 용량을 확보해야 할 때",
+    "description": "Windows 파일 탐색기에서 OneDrive 파란색 구름 아이콘 파일이 오프라인에서 열리지 않거나 PC 저장 공간이 부족할 때, 항상 이 장치에 유지·공간 확보 메뉴와 아이콘별 의미, 삭제·이동 시 주의사항을 Microsoft 공식 지원 기준으로 정리했어요.",
+    "environment": "Windows 11 · Windows 10 (버전 1709 이상) · OneDrive 빌드 23.066 이상 기준 · 공식 도움말 기준",
+    "source": "https://support.microsoft.com/ko-kr/onedrive/save-disk-space-with-onedrive-files-on-demand-for-windows",
+    "source_label": "Microsoft 공식 지원(한국어) — Windows용 OneDrive 요청 기반 파일 관리로 디스크 공간 절약",
+    "checked": "2026-12-28",
+    "verification": "Microsoft 공식 지원 문서 3개 대조 (Windows용 OneDrive 요청 기반 파일 관리로 디스크 공간 절약 한국어·영문, OneDrive 아이콘의 의미 한국어) · 실제 Windows PC에서 직접 실행·촬영 전 · 안 A 정책 적용(AI 만화 + 공식 메뉴 경로 카드, 실제 화면 선택 미첨부)",
+    "problem": {
+      "title": "출근길이나 회의실에서 인터넷이 끊겼더니 구름 아이콘 파일이 안 열리나요?",
+      "text": "OneDrive 요청 기반 파일 관리(Files On-Demand)가 켜져 있으면, 파일이 클라우드에만 있어 PC 용량을 쓰지 않는 대신 오프라인에서는 열리지 않아요. 반대로 모든 파일이 PC에 남아 용량이 꽉 찼을 때도 상태만 바꿔 바로 공간을 비울 수 있어요.",
+      "image": "assets/onedrive-files-on-demand/problem-comic.png",
+      "alt": "파란색 구름 아이콘이 붙은 문서에 와이파이 끊김·경고 표시가 뜨고 저장 공간 막대가 붉게 차서 당황하던 안경 쓴 신입 직장인이, 구름 아이콘이 초록색 체크 원으로 바뀌고 저장 공간 막대가 여유 있게 초록색으로 표시된 화면을 보고 안도하는 두 칸 설명용 만화.",
+      "caption": "상황을 이해하기 위한 AI 제작 만화예요. 가상 인물과 가상 화면이며 실제 Windows·OneDrive 화면이 아니에요."
+    },
+    "path_card": {
+      "title": "파일 탐색기에서 오프라인 유지 · PC 공간 확보 경로",
+      "environment": "Windows 11 · Windows 10 파일 탐색기 (공식 도움말 기준)",
+      "steps": [
+        "파일 탐색기 열기",
+        "OneDrive 폴더 이동",
+        "파일·폴더 마우스 오른쪽 클릭",
+        "항상 이 장치에 유지 또는 공간 확보 선택"
+      ],
+      "note": "공간 확보를 눌러 온라인 전용으로 바꿔도 OneDrive 클라우드 원본은 삭제되지 않으며, 웹이나 모바일 앱에서 계속 볼 수 있어요.",
+      "source": "https://support.microsoft.com/ko-kr/onedrive/save-disk-space-with-onedrive-files-on-demand-for-windows",
+      "source_label": "Microsoft 공식 지원(한국어) — Windows용 OneDrive 요청 기반 파일 관리로 디스크 공간 절약"
+    },
+    "sections": [
+      {
+        "title": "파일 옆 아이콘부터 보고 현재 저장 상태를 구분하세요",
+        "items": [
+          "파일 탐색기의 OneDrive 폴더를 열어 파일이나 폴더 옆에 표시된 상태 아이콘을 확인하세요.",
+          "파란색 구름 윤곽선이면 온라인 전용 파일이에요. PC 저장 공간은 차지하지 않지만 인터넷이 연결돼 있어야 열 수 있어요.",
+          "녹색 체크 표시가 있는 흰색 원이면 로컬에서 사용 가능한 파일이에요. 온라인 전용 파일을 한 번 열어 PC에 내려받은 상태라 인터넷 없이도 열 수 있고, 저장 공간 센스를 켜 두면 일정 기간 뒤 다시 온라인 전용으로 바뀔 수 있어요.",
+          "흰색 체크 표시가 있는 녹색 원이면 항상 사용 가능한 파일이에요. 사용자가 직접 오프라인 유지로 지정해 PC 용량을 차지하지만, 인터넷이 끊겨도 언제든 열 수 있어요."
+        ]
+      },
+      {
+        "title": "오프라인에서도 열거나 PC 공간을 비우도록 상태를 바꾸세요",
+        "items": [
+          "출장·외근·오프라인 회의에서 꼭 봐야 할 파일이나 폴더를 찾으세요.",
+          "해당 파일이나 폴더를 마우스 오른쪽 단추로 클릭하세요.",
+          "오프라인에서도 항상 열려면 항상 이 장치에 유지를 선택하세요. 폴더에 지정하면 그 폴더 안에 새로 생기는 파일도 자동으로 내려받아요.",
+          "온라인 전용 폴더 안에 있는 특정 파일 하나만 따로 골라 항상 이 장치에 유지로 표시할 수도 있어요.",
+          "다 쓴 큰 파일 때문에 PC 용량이 부족하다면 같은 마우스 오른쪽 메뉴에서 공간 확보를 선택하세요. 클라우드 파일은 그대로 두고 PC에 내려받은 사본만 정리돼요."
+        ]
+      },
+      {
+        "title": "메뉴가 안 보이면 OneDrive 설정에서 요청 기반 파일 관리를 확인하세요",
+        "items": [
+          "작업 표시줄 알림 영역에서 OneDrive 클라우드 아이콘을 선택하세요. 아이콘이 안 보이면 숨겨진 아이콘 화살표 안을 먼저 확인하세요.",
+          "OneDrive 도움말 및 설정 아이콘을 누른 뒤 설정을 선택하세요.",
+          "동기화 및 백업 탭으로 이동한 다음 고급 설정을 펼치세요.",
+          "Files On-Demand(요청 기반 파일 관리) 스위치가 켜져 있는지 확인하세요. OneDrive 빌드 23.066 이상에서는 기본적으로 켜져 있어요.",
+          "업데이트된 버전에서는 토글 대신 디스크 공간 확보(기본 권장)와 모든 파일 다운로드 두 버튼으로 보일 수 있어요. 모든 파일 다운로드를 누르면 OneDrive 전체 파일이 PC에 내려받아져 디스크 공간을 차지해요."
+        ],
+        "path_card": {
+          "title": "OneDrive 요청 기반 파일 관리(Files On-Demand) 설정 경로",
+          "environment": "Windows용 OneDrive 앱 설정 (공식 도움말 기준)",
+          "steps": [
+            "작업 표시줄 OneDrive 클라우드 아이콘",
+            "도움말 및 설정",
+            "설정",
+            "동기화 및 백업",
+            "고급 설정",
+            "Files On-Demand"
+          ],
+          "note": "회사 보안 정책(WIP, 이전 명칭 EDP)이 켜져 있거나 일부 타사 백신과 충돌하면 이 옵션이 보이지 않을 수 있어요. Microsoft 안내 기준 Windows 10 지원은 2025년 10월 14일에 종료됐어요.",
+          "source": "https://support.microsoft.com/ko-kr/onedrive/save-disk-space-with-onedrive-files-on-demand-for-windows",
+          "source_label": "Microsoft 공식 지원(한국어) — Windows용 OneDrive 요청 기반 파일 관리로 디스크 공간 절약"
+        }
+      },
+      {
+        "title": "검색·이동·삭제할 때 생기기 쉬운 실수를 미리 점검하세요",
+        "items": [
+          "파일 이름이 아니라 문서 본문 안의 단어로 찾고 있다면 주의하세요. Windows 데스크톱 검색은 온라인 전용 파일의 이름은 찾지만, PC에 내려받지 않은 파일 내부 내용은 검색하지 못해요.",
+          "온라인 전용 파일을 같은 계정의 OneDrive 폴더 안에서 옮기는 것은 괜찮지만, OneDrive 폴더 밖(예: 로컬 D 드라이브 폴더)으로 옮기면 파일이 새 폴더로 내려받아지고 OneDrive에서는 제거돼요.",
+          "공간 확보 대신 Delete로 파일을 지우지 않도록 조심하세요. 온라인 전용 파일을 PC에서 삭제하면 모든 장치와 온라인 OneDrive에서도 함께 삭제돼요.",
+          "실수로 지웠다면 웹의 OneDrive 휴지통에서 개인용(Microsoft 계정)은 최대 30일, 직장·학교용 또는 SharePoint는 최대 93일 동안 복원할 수 있어요. 로컬에 있던 파일은 PC 휴지통에도 남아요.",
+          "Windows 설정에서 요청 기반 파일 관리 항목이 끝내 보이지 않는다면 먼저 최신 OneDrive 버전인지 확인하고, 회사 PC라면 WIP 정책이나 관리자 제한 여부를 IT 담당자에게 문의하세요."
+        ]
+      }
+    ],
+    "checks": [
+      "오프라인 유지로 바꾼 파일·폴더 옆에 흰색 체크 표시가 있는 녹색 원이 보이는지 확인하세요.",
+      "공간 확보를 선택한 파일이 파란색 구름 윤곽선으로 바뀌고, OneDrive 웹사이트·모바일 앱에서 그대로 보이는지 확인하세요.",
+      "중요한 업무 폴더를 OneDrive 폴더 밖으로 잘못 옮기지 않았는지 파일 위치를 점검하세요.",
+      "파일을 정리할 때 삭제가 아니라 공간 확보를 눌렀는지 아이콘과 휴지통을 다시 확인하세요."
+    ],
+    "additional_sources": [
+      {
+        "url": "https://support.microsoft.com/en-us/onedrive/save-disk-space-with-onedrive-files-on-demand-for-windows",
+        "label": "Save disk space with OneDrive Files On-Demand for Windows(영문) — Microsoft Support"
+      },
+      {
+        "url": "https://support.microsoft.com/ko-kr/onedrive/what-do-the-onedrive-icons-mean",
+        "label": "OneDrive 아이콘의 의미(한국어) — Microsoft Support"
+      }
+    ],
+    "lead": "외근 중이나 와이파이가 약한 회의실에서 급하게 자료를 열려는데, 파일 옆에 파란색 구름만 떠 있고 열리지 않아 당황한 적이 있으신가요? 반대로 C 드라이브 용량이 꽉 차서 정리가 필요할 때도 OneDrive 파일을 지우지 않고 상태만 바꿔 해결할 수 있어요.",
+    "summary": "파일 탐색기의 OneDrive 폴더에서 파일·폴더를 마우스 오른쪽 단추로 클릭하세요. 오프라인에서도 항상 열려면 항상 이 장치에 유지를, PC 용량을 비우고 클라우드에만 두려면 공간 확보를 선택하세요. 공간 확보는 원본 파일을 삭제하지 않아요.",
+    "share_image": "assets/onedrive-files-on-demand/problem-comic.png",
+    "published_at": "2026-12-28T11:16:21+09:00",
+    "modified_at": "2026-12-28T11:16:21+09:00",
+    "environment_badges": [
+      "Windows 11 · Windows 10",
+      "OneDrive 파일 탐색기",
+      "공식 문서 기준"
+    ]
   }
 ]
