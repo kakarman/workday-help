@@ -253,5 +253,11 @@
     "status": "게시",
     "priority": 43,
     "slug": "windows-dual-monitor-display-mode"
+  },
+  {
+    "title": "OneDrive 구름 아이콘 파일 오프라인 유지·공간 확보하기",
+    "status": "게시",
+    "priority": 44,
+    "slug": "onedrive-files-on-demand"
   }
 ]
