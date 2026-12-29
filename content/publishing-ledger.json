@@ -342,5 +342,13 @@
     "checked": "2026-12-28",
     "source": "https://support.microsoft.com/ko-kr/onedrive/save-disk-space-with-onedrive-files-on-demand-for-windows",
     "execution": "정기 클라우드 게시 회차 (안 A 정책: AI 만화 + 공식 메뉴 경로·단축키 카드)"
+  },
+  {
+    "cycle": "2026-12-29",
+    "slug": "word-insert-table-of-contents",
+    "title": "Word 보고서 목차를 일일이 치지 않고 자동으로 만들고 업데이트할 때",
+    "checked": "2026-12-29",
+    "source": "https://support.microsoft.com/ko-kr/word/training/insert-a-table-of-contents",
+    "execution": "정기 클라우드 게시 회차 (안 A 정책: AI 만화 + 공식 메뉴 경로·단축키 카드)"
   }
 ]
