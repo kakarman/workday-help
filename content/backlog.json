@@ -271,5 +271,11 @@
     "status": "게시",
     "priority": 46,
     "slug": "outlook-show-use-bcc"
+  },
+  {
+    "title": "Excel 셀에 드롭다운 목록 만들고 항목 추가·제거하기",
+    "status": "게시",
+    "priority": 47,
+    "slug": "excel-create-dropdown-list"
   }
 ]
