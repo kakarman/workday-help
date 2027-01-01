@@ -20,6 +20,7 @@
 - [기본 PC](https://workday-help.vercel.app/pc-basics/): 기본 PC 사용법
 
 ## 업무 해결 가이드
+- [Chrome에서 특정 사이트만 깨지거나 로그인이 꼬일 때 쿠키·캐시 지우기](https://workday-help.vercel.app/chrome-clear-site-cookies-and-cache/): Google Chrome에서 특정 업무 사이트만 화면이 깨지거나 로그인이 반복될 때 다른 사이트 로그아웃 없이 해당 사이트의 쿠키·사이트 데이터만 지우는 방법과, 해결되지 않을 때 전체 캐시·쿠키 삭제 창에서 항목을 골라 정리하는 순서를 Google 공식 고객센터 기준으로 정리했어요.
 - [엑셀 셀에 드롭다운 목록을 만들어 정해진 항목만 고르게 할 때](https://workday-help.vercel.app/excel-create-dropdown-list/): Microsoft Excel(Windows·Mac·웹)에서 데이터 유효성 검사로 셀에 드롭다운 목록을 만들고, 표·범위·쉼표 목록으로 항목을 추가·수정하거나 모두 지우기로 삭제하는 방법을 공식 지원 기준으로 정리했어요.
 - [Outlook에서 서로 주소가 안 보이게 숨은 참조(Bcc)를 켜고 확인할 때](https://workday-help.vercel.app/outlook-show-use-bcc/): Microsoft Outlook(새 Outlook·클래식·Mac·웹)에서 숨은 참조(Bcc) 필드를 표시하거나 숨기는 방법과, 보낸 편지함에서 숨은 참조 수신자를 확인·인쇄하는 법, 정크 메일 필터·수신자 한도·전체 회신 폭주 주의사항을 공식 지원 기준으로 정리했어요.
 - [Word 보고서 목차를 일일이 치지 않고 자동으로 만들고 업데이트할 때](https://workday-help.vercel.app/word-insert-table-of-contents/): Microsoft Word에서 보고서 목차를 손으로 입력하지 않고 제목 스타일로 자동 목차를 만드는 방법과, 본문 수정 후 페이지 번호만 업데이트·전체 표 업데이트, Ctrl + A → F9 필드 갱신, 인쇄 전 자동 업데이트 설정을 공식 지원 기준으로 정리했어요.

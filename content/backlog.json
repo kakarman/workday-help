@@ -277,5 +277,11 @@
     "status": "게시",
     "priority": 47,
     "slug": "excel-create-dropdown-list"
+  },
+  {
+    "title": "Chrome 특정 사이트 쿠키·캐시 삭제하기",
+    "status": "게시",
+    "priority": 48,
+    "slug": "chrome-clear-site-cookies-and-cache"
   }
 ]

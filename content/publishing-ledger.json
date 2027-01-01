@@ -366,5 +366,13 @@
     "checked": "2026-12-31",
     "source": "https://support.microsoft.com/ko-kr/excel/get-started/create-a-drop-down-list",
     "execution": "정기 클라우드 게시 회차 (안 A 정책: AI 만화 + 공식 메뉴 경로·단축키 카드)"
+  },
+  {
+    "cycle": "2027-01-01",
+    "slug": "chrome-clear-site-cookies-and-cache",
+    "title": "Chrome에서 특정 사이트만 깨지거나 로그인이 꼬일 때 쿠키·캐시 지우기",
+    "checked": "2027-01-01",
+    "source": "https://support.google.com/chrome/answer/95647?hl=ko&co=GENIE.Platform%3DDesktop",
+    "execution": "정기 클라우드 게시 회차 (안 A 정책: AI 만화 + 공식 메뉴 경로·단축키 카드)"
   }
 ]
