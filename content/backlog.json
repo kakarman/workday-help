@@ -283,5 +283,11 @@
     "status": "게시",
     "priority": 48,
     "slug": "chrome-clear-site-cookies-and-cache"
+  },
+  {
+    "title": "파일·웹 링크가 원치 않는 앱으로 열릴 때 Windows 기본 앱 바꾸기",
+    "status": "게시",
+    "priority": 49,
+    "slug": "windows-change-default-apps"
   }
 ]
