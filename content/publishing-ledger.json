@@ -374,5 +374,13 @@
     "checked": "2027-01-01",
     "source": "https://support.google.com/chrome/answer/95647?hl=ko&co=GENIE.Platform%3DDesktop",
     "execution": "정기 클라우드 게시 회차 (안 A 정책: AI 만화 + 공식 메뉴 경로·단축키 카드)"
+  },
+  {
+    "cycle": "2027-01-02",
+    "slug": "windows-change-default-apps",
+    "title": "파일이나 웹 링크가 원치 않는 프로그램으로 열릴 때 Windows 기본 앱 바꾸기",
+    "checked": "2027-01-02",
+    "source": "https://support.microsoft.com/ko-kr/windows/apps/change-default-apps-in-windows",
+    "execution": "정기 클라우드 게시 회차 (안 A 정책: AI 만화 + 공식 메뉴 경로·단축키 카드)"
   }
 ]

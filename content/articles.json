@@ -5856,5 +5856,179 @@
       "데스크톱 설정 안내",
       "공식 문서 기준"
     ]
+  },
+  {
+    "slug": "windows-change-default-apps",
+    "category": "기본 PC",
+    "title": "파일이나 웹 링크가 원치 않는 프로그램으로 열릴 때 Windows 기본 앱 바꾸기",
+    "description": "Windows 11·10에서 PDF·TXT 같은 파일이나 웹 링크가 원치 않는 프로그램으로 열릴 때 설정 > 앱 > 기본 앱에서 확장명·앱·브라우저별 기본 프로그램을 바꾸는 방법과, Outlook·Teams 링크가 계속 Edge로 열릴 때 확인할 옵션을 Microsoft·Google 공식 도움말 기준으로 정리했어요.",
+    "environment": "Windows 11 · Windows 10 · 공식 도움말 기준",
+    "source": "https://support.microsoft.com/ko-kr/windows/apps/change-default-apps-in-windows",
+    "checked": "2027-01-02",
+    "verification": "Microsoft 공식 고객센터 5개 문서(Windows에서 기본 앱 변경 한국어·영문, Windows에서 바로 가기 키 한국어, Windows의 일반 파일 이름 확장명 한국어, Outlook 전자 메일 및 Teams 채팅의 웹 링크가 Microsoft Edge에서 열림 한국어·영문) 및 Google Chrome 공식 고객센터 검색 발췌(Chrome을 기본 브라우저로 지정하기 한국어) 대조 · 실제 Windows PC에서 직접 실행·촬영 전 · 안 A 정책 적용(AI 만화 + 공식 메뉴 경로·단축키 카드, 실제 화면 선택 미첨부)",
+    "problem": {
+      "title": "PDF나 웹 링크를 눌렀는데 생각한 프로그램이 아니라 다른 앱으로 열리나요?",
+      "text": "새 PC를 받거나 프로그램을 새로 설치한 뒤부터 더블클릭한 문서와 메일 속 웹 링크가 낯선 앱으로 열릴 때가 있어요. 확장명 글자를 억지로 바꾸면 파일 형식이 깨지거나 이름이 꼬일 수 있어요. 한 번만 다른 앱으로 여는 방법과 앞으로 계속 쓸 기본 앱을 지정하는 순서를 나눠서 살펴볼게요.",
+      "image": "assets/windows-change-default-apps/problem-comic.png",
+      "alt": "왼쪽 칸에서 문서 아이콘이 엉킨 점선 화살표로 잘못된 앱·고장 난 링크·경고 아이콘에 이어진 모니터를 보며 당황하던 안경 쓴 신입 직장인이, 오른쪽 칸에서 문서 아이콘이 하나의 반듯한 화살표로 알맞은 앱과 초록 체크 표시에 연결된 화면을 보고 안도하며 웃는 두 칸 설명용 만화.",
+      "caption": "상황을 이해하기 위한 AI 제작 만화예요. 가상 인물과 가상 화면이며 실제 Windows 설정 화면이 아니에요."
+    },
+    "path_card": {
+      "title": "Windows 기본 앱 설정 열기 (파일 형식·앱·브라우저 변경)",
+      "environment": "Windows 11 · Windows 10",
+      "steps": [
+        "시작",
+        "설정",
+        "앱",
+        "기본 앱",
+        "확장명(.txt·.pdf 등) 또는 앱 이름 검색",
+        "원하는 프로그램 선택"
+      ],
+      "shortcut": {
+        "label": "Windows 설정 앱 바로 열기",
+        "keys": "Windows 키 + I"
+      },
+      "note": "이전 버전 Windows 10(크리에이터 업데이트 전 등)에서는 설정 → 시스템 → 기본 앱으로 표시될 수 있어요. Windows 10 지원은 Microsoft 공식 안내 기준 2025년 10월 14일에 종료되었습니다.",
+      "source": "https://support.microsoft.com/ko-kr/windows/apps/change-default-apps-in-windows",
+      "source_label": "Microsoft 공식 고객센터(한국어) — Windows에서 기본 앱 변경"
+    },
+    "sections": [
+      {
+        "title": "먼저 한 번만 다른 앱으로 열지, 앞으로 계속 바꿀지 구분하세요",
+        "items": [
+          "Windows 파일 이름 끝의 확장명(.xlsx·.pdf·.txt 등)은 컴퓨터에 어떤 앱으로 열고 어떤 아이콘을 보여 줄지 알려 주는 표시예요.",
+          "파일 이름 끝의 확장명 글자를 직접 고쳐도 파일 형식이 변환되지는 않으며 이름만 바뀌므로, 여는 앱을 바꾸려고 확장명을 수정하지 마세요.",
+          "이번 한 번만 다른 프로그램으로 열어 보려면 파일 탐색기에서 파일을 마우스 오른쪽 단추로 클릭하고 연결 프로그램(Open with) → 다른 앱 선택(Choose another app)을 누르세요.",
+          "목록에 원하는 앱이 없으면 PC에서 앱 선택을 눌러 설치된 다른 프로그램을 찾아볼 수 있어요.",
+          "앞으로도 같은 형식의 파일이나 링크를 항상 원하는 앱으로 열고 싶을 때만 아래 Windows 기본 앱 설정을 바꾸세요."
+        ]
+      },
+      {
+        "title": "파일 확장명(.txt·.pdf 등)이나 링크 형식별로 기본 앱을 바꾸세요",
+        "items": [
+          "Windows 키 + I를 누르거나 시작 → 설정을 클릭해 설정 앱을 여세요.",
+          "설정 메뉴에서 앱을 선택하세요.",
+          "기본 앱을 클릭하세요.",
+          "파일 형식 또는 링크 형식 검색창에 바꾸려는 확장명(예: .txt, .pdf)이나 프로토콜 이름을 입력하세요.",
+          "검색 결과 목록에서 해당 항목을 클릭하세요.",
+          "표시되는 앱 옵션 중 앞으로 그 형식을 열 프로그램을 선택하세요.",
+          "한 프로그램이 여는 형식을 한꺼번에 확인하려면 응용 프로그램 기본값 설정(앱별 기본값 설정)에서 앱을 선택한 뒤, 바꾸고 싶은 파일·링크 유형을 눌러 원하는 앱으로 지정하세요."
+        ]
+      },
+      {
+        "title": "기본 브라우저(Microsoft Edge·Chrome)를 원하는 쪽으로 지정하세요",
+        "items": [
+          "Microsoft Edge를 기본 브라우저로 바꾸려면 설정 → 앱 → 기본 앱으로 이동하세요.",
+          "응용 프로그램 기본값 설정에서 Microsoft Edge를 찾아 선택하세요.",
+          "Microsoft Edge를 기본 브라우저로 설정하기 옆의 기본값 설정 버튼을 클릭하세요.",
+          "Google Chrome을 기본 브라우저로 바꾸려면 먼저 PC에 Chrome이 설치돼 있는지 확인하세요.",
+          "Windows 설정 → 앱 → 기본 앱의 앱별 기본값 설정 검색창에 Chrome을 입력해 선택한 뒤, 상단 Chrome을 기본 브라우저로 설정 옆의 기본값 설정을 누르고 아래 기본 파일 형식·링크 유형 목록도 함께 확인하세요.",
+          "Chrome 안에서 바로 지정하려면 Chrome 오른쪽 상단 더보기(⋮) → 설정 → 기본 브라우저 영역에서 기본 브라우저로 설정(Make default) 버튼을 누르세요(버튼이 보이지 않으면 이미 기본 브라우저예요)."
+        ]
+      },
+      {
+        "title": "기본 브라우저를 바꿨는데도 Outlook·Teams 링크만 Edge로 열린다면 확인하세요",
+        "items": [
+          "Windows 10·11의 Outlook 및 Teams 데스크톱 앱은 Windows 기본 브라우저와 별도로 웹 링크를 여는 브라우저 설정을 갖고 있어요(Mac은 해당되지 않아요).",
+          "새 Windows용 Outlook에서는 설정 → 일반 → 파일 및 링크(영문 메뉴: Files and links)에서 Outlook에서 하이퍼링크 열기 드롭다운을 원하는 브라우저로 바꾸세요.",
+          "클래식 Windows용 Outlook에서는 파일 → 옵션 → 고급 → 파일 및 브라우저 기본 설정에서 Outlook에서 하이퍼링크 열기 드롭다운을 원하는 브라우저로 바꾸세요.",
+          "Windows용 Microsoft Teams 데스크톱 앱에서는 설정 → 파일 및 링크 → 링크 열기 기본 설정 드롭다운에서 원하는 브라우저를 선택하세요(Teams에서 이 설정을 바꾸면 Outlook과 Teams 모두에 반영돼요).",
+          "Edge 사이드바에 메일이나 채팅 창이 자동으로 열리는 동작도 끄려면 Edge 주소 표시줄에 edge://settings/sidebar를 입력해 들어가(또는 설정 및 기타 → 설정 → 사이드바) 앱 및 알림 설정의 Outlook·Teams 측면 창 자동 열기 토글을 끄세요."
+        ],
+        "path_cards": [
+          {
+            "title": "새 Windows용 Outlook — 링크 열기 브라우저 바꾸기",
+            "environment": "Windows 10 · 11 · 새 Outlook",
+            "steps": [
+              "설정",
+              "일반",
+              "파일 및 링크(Files and links)",
+              "Outlook에서 하이퍼링크 열기"
+            ],
+            "note": "드롭다운에서 원하는 브라우저를 선택하세요.",
+            "source": "https://support.microsoft.com/ko-kr/outlook/web-links-from-outlook-emails-and-teams-chats-open-in-microsoft-edge",
+            "source_label": "Microsoft 공식 고객센터(한국어) — Outlook·Teams 웹 링크 설정"
+          },
+          {
+            "title": "클래식 Windows용 Outlook — 링크 열기 브라우저 바꾸기",
+            "environment": "Windows 10 · 11 · 클래식 Outlook",
+            "steps": [
+              "파일",
+              "옵션",
+              "고급",
+              "파일 및 브라우저 기본 설정",
+              "Outlook에서 하이퍼링크 열기"
+            ],
+            "note": "드롭다운에서 원하는 브라우저를 선택하세요.",
+            "source": "https://support.microsoft.com/ko-kr/outlook/web-links-from-outlook-emails-and-teams-chats-open-in-microsoft-edge",
+            "source_label": "Microsoft 공식 고객센터(한국어) — Outlook·Teams 웹 링크 설정"
+          },
+          {
+            "title": "Microsoft Teams 데스크톱 — 링크 열기 브라우저 바꾸기",
+            "environment": "Windows 10 · 11 · Teams 데스크톱",
+            "steps": [
+              "설정",
+              "파일 및 링크(Files and links)",
+              "링크 열기 기본 설정"
+            ],
+            "note": "Teams와 Outlook 중 한 곳에서 바꾼 설정은 두 앱 모두에 반영된다고 공식 문서에 안내돼 있어요.",
+            "source": "https://support.microsoft.com/ko-kr/outlook/web-links-from-outlook-emails-and-teams-chats-open-in-microsoft-edge",
+            "source_label": "Microsoft 공식 고객센터(한국어) — Outlook·Teams 웹 링크 설정"
+          }
+        ]
+      },
+      {
+        "title": "설정을 바꾼 뒤에도 안 열리거나 목록이 잠겨 있을 때 점검하세요",
+        "items": [
+          "바꾼 확장명(예: .pdf, .txt)의 실제 파일을 파일 탐색기에서 다시 더블클릭해 선택한 프로그램이 열리는지 확인하세요.",
+          "열 수 있는 앱이 아예 없는 낯선 파일이라면 시작을 누르고 Microsoft Store를 입력해 Enter를 누른 뒤, 검색창에 확장명 이름을 입력해 호환 앱을 찾아보세요.",
+          "확장명 이름을 모른다면 파일을 마우스 오른쪽 단추로 클릭해 연결 프로그램 → Microsoft Store 검색을 선택해 호환 앱 목록을 확인하세요.",
+          "웹 링크가 여전히 특정 브라우저에서만 열린다면 브라우저 확장명 목록 외에도 Outlook·Teams의 하이퍼링크 열기 옵션을 다시 확인하세요.",
+          "회사·학교에서 지급해 관리하는 PC라면 기본 앱 변경이나 Microsoft Store 앱 설치가 정책으로 제한될 수 있으니, 직접 우회하지 말고 IT 담당자에게 요청하세요."
+        ]
+      }
+    ],
+    "checks": [
+      "파일 탐색기에서 바꾼 형식(.pdf, .txt 등)의 아이콘과 더블클릭 시 열리는 프로그램이 의도한 앱으로 바뀌었는지 확인하세요.",
+      "파일 이름의 확장명 글자를 직접 수정하지 않고 Windows 기본 앱 설정 또는 연결 프로그램으로 바꿨는지 점검하세요.",
+      "기본 브라우저를 변경했다면 일반 링크와 함께 Outlook·Teams 안의 링크도 원하는 브라우저에서 열리는지 확인하세요.",
+      "한 번만 다른 앱으로 열 때는 기본 앱 설정을 건드리지 않고 연결 프로그램 → 다른 앱 선택을 썼는지 확인하세요."
+    ],
+    "additional_sources": [
+      {
+        "url": "https://support.microsoft.com/en-us/windows/apps/change-default-apps-in-windows",
+        "label": "Change Default Apps in Windows(영문) — Microsoft Support"
+      },
+      {
+        "url": "https://support.microsoft.com/ko-kr/accessibility/windows/keyboard-shortcuts-in-windows",
+        "label": "Windows에서 바로 가기 키(한국어) — Microsoft Support"
+      },
+      {
+        "url": "https://support.microsoft.com/ko-kr/windows/experience/storage-filemanagement/common-file-name-extensions-in-windows",
+        "label": "Windows의 일반 파일 이름 확장명(한국어) — Microsoft Support"
+      },
+      {
+        "url": "https://support.microsoft.com/ko-kr/outlook/web-links-from-outlook-emails-and-teams-chats-open-in-microsoft-edge",
+        "label": "Outlook 전자 메일 및 Teams 채팅의 웹 링크가 Microsoft Edge에서 열림(한국어) — Microsoft Support"
+      },
+      {
+        "url": "https://support.microsoft.com/en-us/outlook/web-links-from-outlook-emails-and-teams-chats-open-in-microsoft-edge",
+        "label": "Web links from Outlook emails and Teams chats open in Microsoft Edge(영문) — Microsoft Support"
+      },
+      {
+        "url": "https://support.google.com/chrome/answer/95417?hl=ko&co=GENIE.Platform%3DDesktop",
+        "label": "Chrome을 기본 브라우저로 지정하기(한국어) — Google Chrome 고객센터"
+      }
+    ],
+    "lead": "업무 자료로 받은 PDF를 열었더니 평소 쓰던 뷰어가 아니라 다른 프로그램이 켜지거나, 기본 브라우저를 바꿨는데도 메일 속 링크만 계속 Edge로 열릴 때가 있어요. 확장명을 함부로 고치지 않고도, 한 번만 다른 앱으로 여는 방법과 앞으로 계속 쓸 기본 앱을 안전하게 지정하는 순서를 모았어요.",
+    "summary": "Windows 키 + I로 설정을 연 뒤 앱 → 기본 앱에서 파일 확장명(.txt·.pdf 등)이나 앱 이름을 검색해 원하는 프로그램을 선택하세요. 기본 브라우저를 바꾼 뒤에도 Outlook·Teams 링크만 Edge로 열린다면 각 앱의 파일 및 링크 설정에서 하이퍼링크 열기 브라우저를 따로 바꿔 주세요.",
+    "share_image": "assets/windows-change-default-apps/problem-comic.png",
+    "published_at": "2027-01-02T11:13:11+09:00",
+    "modified_at": "2027-01-02T11:13:11+09:00",
+    "environment_badges": [
+      "Windows 11 · 10",
+      "기본 앱 설정",
+      "공식 문서 기준"
+    ]
   }
 ]
